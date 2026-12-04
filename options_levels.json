@@ -514,16 +514,16 @@
    "spot": 3646.43,
    "spot_time": "2026-12-04T13:59+07:00",
    "spot_source": "OKX XAU-USD index 1m close at 15:00 Beijing",
-   "usdcny": 6.6587,
-   "usdcny_source": "ECB via frankfurter.dev (2026-12-03)",
+   "usdcny": 6.6706,
+   "usdcny_source": "ECB via frankfurter.dev (2026-12-04)",
    "grams_per_oz": 31.1034768,
    "series": {
     "2701": {
      "au_future": "au2701",
      "au_close_cny_g": 783.42,
      "au_settle_cny_g": 801.46,
-     "au_close_usd_oz": 3659.44,
-     "premium_usd_oz_vs_spot": 13.01,
+     "au_close_usd_oz": 3652.91,
+     "premium_usd_oz_vs_spot": 6.48,
      "ratio": 4.6545
     }
    }
@@ -650,10 +650,10 @@
     "expires_at_th": "2026-12-25T14:00+07:00"
    }
   ],
-  "fetched_at": "2026-12-04T17:43:40+07:00",
+  "fetched_at": "2026-12-04T23:22:34+07:00",
   "stale": false
  },
- "generated_at": "2026-12-04T17:43:52+07:00",
+ "generated_at": "2026-12-04T23:22:46+07:00",
  "_note": "Option open-interest levels from PROXY markets (GLD ETF options via Cboe; SHFE au options). Not CME/COMEX data, not trade signals. level_spot = strike converted to spot XAUUSD (gld, shfe) or to Skilling US100 points (qqq: QQQ options, strike * NDX/QQQ - 5).",
  "qqq": {
   "source": "Cboe delayed quotes QQQ.json (Invesco QQQ ETF options; proxy for Nasdaq-100, not CME/NDX futures options)",

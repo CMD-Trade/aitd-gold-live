@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T12:09:16+07:00",
+ "generated_at": "2026-12-24T20:23:09+07:00",
  "note": "หัวข้อข่าวและลิงก์จาก RSS สาธารณะเท่านั้น · หมวดและ ทองบวก/ทองลบ/กลาง ติดอัตโนมัติจากคำในหัวข้อ (keyword) ไม่ใช่บทวิเคราะห์",
  "sources": [
   {
@@ -7,7 +7,7 @@
    "name": "Google News (gold)",
    "ok": true,
    "parsed": 100,
-   "fresh": 57,
+   "fresh": 49,
    "used": 10
   },
   {
@@ -15,7 +15,7 @@
    "name": "Google News ไทย (ราคาทอง)",
    "ok": true,
    "parsed": 100,
-   "fresh": 97,
+   "fresh": 96,
    "used": 8
   },
   {
@@ -23,7 +23,7 @@
    "name": "Google News (Fed)",
    "ok": true,
    "parsed": 100,
-   "fresh": 44,
+   "fresh": 45,
    "used": 5
   },
   {
@@ -31,7 +31,7 @@
    "name": "Reuters (via Google News)",
    "ok": true,
    "parsed": 100,
-   "fresh": 11,
+   "fresh": 10,
    "used": 5
   },
   {
@@ -39,7 +39,7 @@
    "name": "Kitco (via Google News)",
    "ok": true,
    "parsed": 100,
-   "fresh": 18,
+   "fresh": 19,
    "used": 4
   },
   {
@@ -69,8 +69,8 @@
    "name": "investingLive (ForexLive) RSS",
    "ok": true,
    "parsed": 25,
-   "fresh": 4,
-   "used": 4
+   "fresh": 3,
+   "used": 3
   },
   {
    "id": "fxempire",
@@ -91,13 +91,280 @@
  ],
  "items": [
   {
-   "title": "Morning briefing: The US treasury yields continue to stay higher",
+   "title": "Gold Down 20% from Last Christmas Eve, Silver Drops 40%",
+   "source": "BullionVault",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcjhneVZGNzB3Yy0wOWN3dUEzVC1XbVZ1ZXlvaHU1dThRMXhrTW96SVJxVXoySGw5Y1ZuZXIzV0EyZE9INnFyWEF0UU5SSk1Db3pyYy1FWFMzcXB2VEtiMkR0U2VjVkVXUi0zNVVqN3gwQnRIcVRhdXlmOGFfRnZDTlZDcTFNMTBHalJlWWVkVGlzZDRmZEEyWQ?oc=5",
+   "published": "2026-12-24T20:05+07:00",
+   "feed": "gn_gold",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "ทองลบ"
+  },
+  {
+   "title": "Gold News: Spot Gold Buyers Return, but Firm Yields Test the Rally",
+   "source": "FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdkJsUWp6ZWVTNHJvN09mVmRPQ3d5enQ2ejJJMW1TNGNjTUZzbWRQUUI5aGd4eWJlTlBZVUx0M25rSTBOUXhadWJLX1FGd3FZM1hPbHl5TnpUel9NeFVxcC0xeUN6R293UWcySTRSRlRuX1Z5Q2FTOUhVMFJYY0R1M0VUZ1N6Zkx2VHExSXNqVEtrN29aR0JiVXVZRk0tRmMtdGNNREVFVXZlZkEta1JjRmJTSGcxdw?oc=5",
+   "published": "2026-12-24T19:35+07:00",
+   "feed": "gn_gold",
+   "tags": [
+    "ดอลลาร์/บอนด์"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeDlOOWtselVIeF91LVR4WE51OGEyYnd4VjVRTjBpeWhKY19wR2RSdHgtRzZwZDRlRnEtejFTYjU2eXNXZFZwbzk5ZmxGckFqaWJtVlNmcm4wRTFQRXhCUTgwX2lZb2lPUDcxRkVFVmJtWDBJV3dzb1FEcVJfeDJVczNOV1FxN1VQZFRDNFhvTTR5NmJM?oc=5",
+   "published": "2026-12-24T19:13+07:00",
+   "feed": "gn_fed",
+   "tags": [
+    "Fed/ดอกเบี้ย"
+   ],
+   "lean": "ทองลบ"
+  },
+  {
+   "title": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+   "source": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNV09WaUo2Vkt6RjNha2o1MkVwSVg3Sk9aT3ZPZFBHSi1Ec1cyMnlVLUh3c1hZWE81d0lta1JzSEp4Z2J4MnpRWUlaS2RteG9EazVtbGFhakZjR0Y5R2xCUUJ5d2FXSXUwRzBaQzJ5dGRpQzM1OU5QYlpHaDExT3BXS1NwekRsTS1WdUs1Ty1KTjM0RUdqRUpUZ2hUUnBELVZOcnRFT1lhTE5lcDM0TGpybE9hbDVJOFFCcFd6MUp0R29KNVd2cEVoeG5naS05a0gtODlKd3dMSTRQUGR2UjMzZnhYR0lvZjd5X3RYbUYtS0xmU2ZZeVpGem9YYjFtVWJKRjVLdTE1a3ZFMVHSAZACQVVfeXFMTi0tQ1gweGZEY090Ukl6ZGxQc0dOdS1xWFJYYzhLc0Z0Z2xJcXg3dmFCaUFMYktQSlNMWk9GZmVyOW5Qd1dWZkRPeEF3c3JtT1BESlNVdFltTHRNSGlfNFQ5eEpRVFI0ZG53OWFTT3dBa0VFbU5SMm1ubFVUemlXTklqRVlDRzQtWEFqNDc4Y2l1bWhkWTVqM1M1bUF3R2ktalNVRkNwMFhjeE0xR3hsdHB4VjRRejZ4RHRCYXZlVjg1ajVXdUpoZV9QSzVHdVRvMjlUd2szV1dINkEzc3hxTHJlcl9wLWxZM1dSdG5lUE1UckNsdGctRTV5M25NQ0NvQnBlWENJNzFSTTdRcVJTOGY?oc=5",
+   "published": "2026-12-24T18:52+07:00",
+   "feed": "gn_gold",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Experts agree: US Dollar rally is real, with the Greenback \"up 8% so far in 2026\"",
    "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUprQmREd0xuY0RnemFTYTk3Wk11NGNSOFdhVmZsYjlnNWVYdWhSWTdFTWZPbkVNTENFSDhkTHhkWkpyQVBIZDBpcDlBSjJBUjV6TXQxTFVXX0liU282Q3FOd09yZmpyQXM3Qmo1cWZzZDRZQUZlSTZoZlJ6eWVNWjlOUDdRNElTdWRCWENhZ2ItMFdFYmQxOWhya285WXNVWF9RY2FFSGFqR1kydzBF?oc=5",
-   "published": "2026-12-24T11:54+07:00",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUjBjakRZMnFGVFZPekgwb2VTUGZGQllhNHVtT2dibnRRTE5BUnlhLTFSM25CSXR3S19LX091WThsWk8wU1pkZWFFSkFGZ3Q1Wm1iQVowTE1FWlQySDhMbHZCc2tWSmtFUkVZMjVEMW01VDE4OHRhbVBHNWZDRTJiWmstZ1VuOVdGRm8tbEo4dUZHZDRqenJOVGNvVmlpWG1XekhrdF9pQnl6eTlTa09mMXZtVGZ3WkZmT2RqbDdfT2g?oc=5",
+   "published": "2026-12-24T18:45+07:00",
    "feed": "gn_fxstreet",
    "tags": [
     "ดอลลาร์/บอนด์"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Gold holds $3,600: Analyst says \"Gold's upside appears limited\"",
+   "source": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPandLTTl2aC1uXzE0aF9VUDlaZTNSaGhKZU9QYW96TlJrb2ZFcmlRY3R3eHNvRnV2NE5mak5CMXVCeElCUWF4U3RieDdnQi1pcHFLOGNCQWVNTDJNdUlRWS1Kd080eTJxRV9aRFU0bVVfeUsyLXpLdlNSU1FzZmdOSGl0dDl2ODRWeUVXSl94a01laXVITk1SY2k4ajhPaEgtbU1OeF9adjU?oc=5",
+   "published": "2026-12-24T18:29+07:00",
+   "feed": "gn_fxstreet",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "ราคาทองวันนี้ 24 ธ.ค. ปิดตลาดเพิ่ม 450 บาท ทองแท่งขายออก 58,650 บาท | The Bangkok Insight",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pNWZjZnpDTUx0aGk5N1F4UXpsRkpXUTJQMm1DQUVHcDBmNWZBMHZrVlRCbzBlbE9jMEFQOGFLamR2MzRKa3dpUXdvVzZ4aTZzZmVwZE9tN210NHh1MGQwQks0TGlVaHdzNk5VX3VXdmVWMmJEZ2o3SzBzUmJrT1U?oc=5",
+   "published": "2026-12-24T18:12+07:00",
+   "feed": "gn_th",
+   "tags": [
+    "ราคาทองไทย"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind",
+   "source": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQzBLQU9uYkN4WEN0dVVWd0xpT2lYNWdWeEFYb2g1VGdHaFQxZG5ra3pIVXY2N3c5QnhvVTNIejhpM0J1X0pqLVc4cy1FMnV6Yjd1TG0zTkpwVzhOSUJyWDFlSXJOMzJqTFh4aXpmYkdDTDJMS2Nxd01YZUtsTWUxWk0tSkNfRXlkM083YWNOV21wRHRBRXBTdGdGWnlIUXQ5aldvaUQzS3hMZkFQei1WZEg0cVpsQQ?oc=5",
+   "published": "2026-12-24T18:06+07:00",
+   "feed": "gn_gold",
+   "tags": [
+    "Fed/ดอกเบี้ย",
+    "เทคนิค/คาดการณ์"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "ราคาทองวันนี้ปรับขึ้น 450 บาท เปลี่ยนแปลง 17 ครั้ง",
+   "source": "Thunhoon",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnZHNWNUZoOUthUUpPM1JhYkZPcmJpZzFvN3F0VGotemJCakUxSlRMV1ZyLWxzZE4ybnVfLS1pM3A5X2ZzdHRoNHJfb01KaklabUE?oc=5",
+   "published": "2026-12-24T18:03+07:00",
+   "feed": "gn_th",
+   "tags": [
+    "ราคาทองไทย"
+   ],
+   "lean": "ทองบวก"
+  },
+  {
+   "title": "อัปเดตราคาทองวันนี้ 24 ธ.ค. 69 ปิดตลาดปรับขึ้น 450 รูปพรรณขายออก 59,450 บาท",
+   "source": "Thairath",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tazJIRTlDV3Q5TWFQV1BlUDd1QUFPejIzcUk1Qm1hUFplNFBmOExxTHZQbWlWRTJ3dkRTcUJXak9FU0ZZYklEZXBMR0dnazJ6ekc1OTIwOW5CamM?oc=5",
+   "published": "2026-12-24T18:00+07:00",
+   "feed": "gn_th",
+   "tags": [
+    "ราคาทองไทย"
+   ],
+   "lean": "ทองบวก"
+  },
+  {
+   "title": "ราคาทองวันนี้ 24 ธ.ค. ปิดตลาดเพิ่ม 450 บาท ทองแท่งขายออก 58,650 บาท",
+   "source": "The Bangkok Insight",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53d1hSbXFWOTZIRzhTRG44SVFPd2FPTDhUbVFOeUVyUmVEMllUanc3a1Q4alIwTmNvR1Z4RlNhWTZ4RGxXeHdldGhsZkJQOHFaNW5rSVJBLWUyeGsxNG9UeE9QanpCeUxTV3poY3FjMUhPdmY4UEtDbQ?oc=5",
+   "published": "2026-12-24T17:56+07:00",
+   "feed": "gn_th",
+   "tags": [
+    "ราคาทองไทย"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "ราคาทองวันนี้ ปิดตลาด ล่าสุด 24 ธ.ค. 69 เพิ่มขึ้นรวม 450 บาท",
+   "source": "Sanook",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XOUpCc3IxWmRYUnJvX0pyNUpyS1ZoQmNLOXdMeDR6aTFjdnpxd1JuTFVybU42VU9WMHJpa243MWVyVVpkTXV1X1A3amw?oc=5",
+   "published": "2026-12-24T17:34+07:00",
+   "feed": "gn_th",
+   "tags": [
+    "ราคาทองไทย"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "ราคาทองวันนี้ 24 ธ.ค. ปิดพุ่ง 450 บาท! ทองรูปพรรณขายออก 59,450 บาท รับแรงซื้อสินทรัพย์ปลอดภัย",
+   "source": "วารสารการเงินธนาคาร",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PZ3NzYTZYUUI3Uk5hcnQtMTlvNVFjMDNpUUhuTk9vdzRvb1phdUJ1Wkc2Uk5hZ0MwUnFKYk9xR3lpQkZ2S1hGbENzdUN2S2lzZVo0Sg?oc=5",
+   "published": "2026-12-24T17:33+07:00",
+   "feed": "gn_th",
+   "tags": [
+    "ราคาทองไทย"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "ราคาทองปิดตลาด วันที่ 24 ธ.ค. 2569 เพิ่มขึ้น 450 บาท",
+   "source": "pptvhd36",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wbEJmNUFRUE5FS3k1d1gyQWpmaXRCbEZfMXh3a2VIQ3JIUWE0TV8zeEZTakszUzk4NzFlVTZXNFFSMW9xaGlKM2tKR05PM2RwdVVNSDU4THZEUUhyY3pwdmFNV3VYQQ?oc=5",
+   "published": "2026-12-24T17:33+07:00",
+   "feed": "gn_th",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "ทองบวก"
+  },
+  {
+   "title": "Fed’s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRnV0VkdJNVU3dTFCNk9rcXd2NVRYLU81Y2pCdzVRWnZkNVVNVlhzUzhJTDRYSGNMTHFHbGtuTXJEaVJ2WXFZOEFYRENSWDdDMjBZMGpuUDNueUtkaG81V0kyVmdUTjJveWZGLUpyd3RqWlNaX05xTG41aEVWblpxNC12TFNpYUl0RXF6NTZCcU8tZlJLZms4VjdaQ201d0xlanZHa1BB?oc=5",
+   "published": "2026-12-24T17:30+07:00",
+   "feed": "gn_fed",
+   "tags": [
+    "Fed/ดอกเบี้ย"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+   "published": "2026-12-24T17:29+07:00",
+   "feed": "gn_gold",
+   "tags": [
+    "Fed/ดอกเบี้ย",
+    "ดอลลาร์/บอนด์"
+   ],
+   "lean": "ทองลบ"
+  },
+  {
+   "title": "ราคาทองวันนี้ (24 ธ.ค. 69) ปิดตลาดพุ่ง +450 บาท เช็กราคาล่าสุด",
+   "source": "bangkokbiznews",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sQklRVWYxSXVxRl9ZbUlEM1FKdkxHQVhPZHdjUUluTW1ocno3NmxsaVpfLWRUY2xwaUpzRU5qbkxlN2g2aUxvWGpjT3ljZEdtVlhTb0VIbUNrdjVWWnQ5RG9FUDVydw?oc=5",
+   "published": "2026-12-24T17:04+07:00",
+   "feed": "gn_th",
+   "tags": [
+    "ราคาทองไทย"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Gold and Silver up but is the USD rally over? Nasdaq and Nvidia on thin Ice? [Video]",
+   "source": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM3FrekVYYUJyZWJzRnBFZzdKdW4zbXpwWjFUUlVSdFBkcS1Ud2FpSGhUTW9aTHFpVjZPMTZfeEZOWEd5UF90TXoteWFHdThfd0ZHV2RBSHlMNGI5YlIzc1RjWUVzcVFtTkhnNldONVNYNF9zekk1U3o2QV9FZm12V25Demxibnl3cWY5ZVBkWjZuQV9oaGRTbVpyQlQxd25CX2QxSzRIRmVWN2ZLOHFiWXNGNnVZXzVLLV9abEFVS1lMUmdrN1E?oc=5",
+   "published": "2026-12-24T16:29+07:00",
+   "feed": "gn_fxstreet",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "ทองบวก"
+  },
+  {
+   "title": "Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Interest Rates, and Wall Street Would Be Wise to Pay Attention",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb3NvTzRYclVtYWZaenFBak1USFhPVW5vUDhuNmZicF9XLXA3OFVJRTdwOU1ZZVBQakdDZUQtdS1VQ0Jyd1J2VElXdGFfaTd6ZkUzYm5fVjVxZEZSX28yWGFpWU9Wc2E4LTl3aU5QcFJfM0NoYWdOcFhhd3dGaktXcGgteDdaR2UzYVhCdnlydmF2YkpsU3c?oc=5",
+   "published": "2026-12-24T16:21+07:00",
+   "feed": "gn_fed",
+   "tags": [
+    "Fed/ดอกเบี้ย"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "US Fed seen raising interest rates twice more in early 2027 as inflation stays elevated",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV1BXNllXVlFxRG1ncHotMjJYSi1rU0RUa3hzN3FEZi1aU1F0b3Bvbk5JSTRwRUxGeGNaUEFyVGd5TnNsZzVPcXk2T2NOVURucXJLYVcxb2ppQWVXdXVfU2FULXlOVTVQWFBSdV9sUU1OTnlPcVYzNkoyaFB1NzZIcGdGMEU1UEE4LWVuMldPSTVVOXhfRkZvb1RJZzNNWnZycDdZODBhcnRXYjgxVmhHeFNqYkV3c3FCbDk2Y0xjdWRQOTlWQnZPM3dMZjZyYzBObHBtRzB4d0FOTWE2a1B3dzBJZGRKNi1lcUZKa1V0X3FkaGxPTVZF0gH8AUFVX3lxTE5sOW1yaDRfMkZ3aVlveUtxWTl3UFNXNkdWQm9xMXJtRC1kajVhT3NRUXNUOVhsNy13ODRTMlZ6TDlRNWxJNVVlRU5ySVVvZHU3ajVHSFdKMnl5emNvMlZoVlowTEpKb29nM0huV194dEh0SVd2bzNOMzNSN0lYbVA2MXFFbm1QSmNrU3B2THdQWldRd2RyWjR2N1d6aUh1WTl2YTJCLWR2aGdpb2Nuc3VGNGgybU1NdlNFZEQ5OWZyU3dfUjNTWnhmN3pVVkNtQndBa3Z6anBkV29vWkpVRlZOM1JrVGhIbVdybGJYdzI1c0xMVFN0dkhlaC1xZw?oc=5",
+   "published": "2026-12-24T15:34+07:00",
+   "feed": "gn_fed",
+   "tags": [
+    "Fed/ดอกเบี้ย",
+    "เงินเฟ้อ"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Gold vs Bitcoin: Ratio Breakout Favours Gold Over Bitcoin",
+   "source": "FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLWRvRFVuOGtENUdUSnVldWphM092Q0RyN0hyNVlFNFZRYTNYQW9ESzhaWjhydVlhV3haN1F3bWRxSDZRSHJybWVNN1Q0cWNPdjZuUlBmbFdjT29EaTMyU2x0SlpLLXRDS3VuU0tvT2dPWUFuWWI3QjI5SFFoYmEtYTlTaE45dzZ3b09vdVNPR3R5UHo4d1RXWkRsRnVfQy1ack1IdXUyWWxPczQ?oc=5",
+   "published": "2026-12-24T14:46+07:00",
+   "feed": "gn_gold",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "McEwen opens Stock Mine, targets tripling gold production",
+   "source": "Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaUtCaklJTmpKZzEtNHBKZUQyM2g1dWMxV3h4RWJNbE4xZnVVMzVVeW4zakFIRHRkbVN0WkR3U2YtUlBFeXVMcWE2SW14LUtMVU82OU5tZjlhVU5KWERFYzlnVVFEU1JWb3VfQTVHSHJhNjFnZkxBNFFzVDBydHRkRW5DajlKQkU?oc=5",
+   "published": "2026-12-24T14:03+07:00",
+   "feed": "gn_gold",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Gold chart of the day: Buyers stir the pot but how much can we trust a bounce on Christmas Eve?",
+   "source": "investingLive",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS1J5dm9mNlBvektPSEpVeC13VFR2Yzh2bzJaaVhCUklBZHNpbE1rMnNUS3V6NVNqaVQyYkVwQk9nX0FkdjVNNVZMV2RvLUc5aDBJOEtRcEpLS0I0YXloRVd2M0FaSTM0bFlXMVRVdU1HUmNXbkpyUnVEY1pGQmpTZWMtS0FvREdjZ3pFNGF6Sm5lVU1ZVTViWEZwQ0xTQXFWVHA5WWFPMFBfNkpJQkdRZnAxSVQ4VFFiYnZkRkFiUDg3aDBoT01rQ2RKMzg?oc=5",
+   "published": "2026-12-24T13:46+07:00",
+   "feed": "gn_gold",
+   "tags": [
+    "เทคนิค/คาดการณ์"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Gold (XAUUSD) & Silver Price Forecast: Gold Breaks Trendline, Is $3,688.49 Next?",
+   "source": "FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlJDdExxZDRsdDBTTWNZYjZRTzdJcVhoZWxJMGdjenIxNzRTUURUbVJJem8zMWtyTU1GWnBSc1ItYWEzazd1T051YzFBak9oV1JWdlpLaWFlbEhYN0NZWUMwUkZuRnkwNDRsRmxpVlFaQ3UzVXlPSGZWVHFGUnpPbmVFaHpnWHlsaktUUURWaEJTeTZjOTlSTkNqSjdTMmpSQWh1Q2lIaXVaY3gtUEFhSjdaREJQaG9reUF4UU5iMA?oc=5",
+   "published": "2026-12-24T13:38+07:00",
+   "feed": "gn_gold",
+   "tags": [
+    "เทคนิค/คาดการณ์"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Gold Spot Prices | Silver Prices | Platinum & Palladium",
+   "source": "Kitco",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UZW9OY3B0aUpxd0RPZEJjSHhJXzZzd1lZSTZyOHgtMU96OU1fVlpCcENYQ0R4Ylp3OTc5YzdtMzZsdVVJOWNHOEYzVEdZbkdrTHp5VGRR?oc=5",
+   "published": "2026-12-24T11:47+07:00",
+   "feed": "gn_kitco",
+   "tags": [
+    "ทั่วไป"
    ],
    "lean": "กลาง"
   },
@@ -152,275 +419,6 @@
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zWFFpajhleF81Ty1MczJJZkMwajhSVDhrU0JabkR2UEdlSklyejR5cVBSU3B6cEFtQU4wREEtdmFEWDJadVYzWFZPSQ?oc=5",
    "published": "2026-12-24T11:08+07:00",
    "feed": "gn_th",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "ราคาทองครึ่งสลึงวันนี้ 24 ธันวาคม 2569 อัปเดตล่าสุด \"ราคาทองรูปพรรณ\" กี่บาทแล้ว",
-   "source": "Thairath.co.th",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IZmZYLURjaXhnbHR1QVlXc0t0azcycDh6cFF4RDNhWV9Bc3REQ3BpUkJUZ1Q2X05OdlVudl9NVFJMV25zT3RSNm1KWWRiUWhsbmJ6Q1FOT1o4Tlk?oc=5",
-   "published": "2026-12-24T11:05+07:00",
-   "feed": "gn_th",
-   "tags": [
-    "ราคาทองไทย"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "'Biggest problem isn't China, it's the Fed': Trump slams interest rate hikes",
-   "source": "CNBC TV18",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZjc4ei1vNUpjdzROMUxaWUVqbkQ0c1loR0dfZ1Zkd3ZTUGo0dGZMd2R3UklKZHNSemtaWlFHZzBTbW02MXVtQWdvZjBrUkdTUng1d3J2Zm1NU0NubUhlV1dxTjhhU3JVNXNOUF9ycTBTa3QyMHlOU1p2c2JIaVN1ZkwwRHVCTlZSVnZVZW1Iclc0cEpIZlZwVTZabFlENXRINXc4dmUtU3NHeGJucmMxQy0xM1bSAboBQVVfeXFMTVFWbHM2dEZiMENMN3U4QUoyemkwa1J3TWoyM085RkI0MVlqZEk3YkotSGZiSldocU5MOXFpcTM0ZmJzU2lhc214dkxQZFZHZzl5REhhdXpJX29fc2R0VXlJcGo4b1pzVXlXenQ3dHZOWE83U2tVTDIzWFdjV3VUTDJEbVVhY2FoM3ZRT3dEclk0cGp4WUR3NnhDWDFCeVVMaEYwblRRU1N6Rm51dEtCblZ6c0dFWVhFNnZn?oc=5",
-   "published": "2026-12-24T11:02+07:00",
-   "feed": "gn_fed",
-   "tags": [
-    "Fed/ดอกเบี้ย"
-   ],
-   "lean": "ทองลบ"
-  },
-  {
-   "title": "ทองคำลุ้นฝ่าด่านหิน3,735 ดอลล์ชี้ชะตาขาขึ้น",
-   "source": "Thunhoon",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9KSmdzQTBITE5qb0Z4Z3JvR2pLbUJWaGRyRG1yWFNaSkUzaVVKMEswRHp4MEkycUhFamkzN1RkSkJKb2ptb1E?oc=5",
-   "published": "2026-12-24T10:55+07:00",
-   "feed": "gn_th",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Gold extends recovery from monthly low as bulls shrug off Fed hike bets amid softer USD",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV0psdEYwX1ZXdGlvTjEzeDZHaWlORUNEbXl5NU5qREl6cHBmTGF0TUpsb2VHbDJIc2ZYWEhJRENQNEFEejRtMnBlNXFUN01xUG1hS0NwODNnTEhDOGVCTWNEZkFoQ0tHOExyd2I4dXVuSkJwSFRQbTF2bWdoNUl3bEZtTGhWWnpZYV9YclM0ZVVmQ1JVNUgtUkR2Y3VCblNFZnpXRzEyYVhRZ1puNWZVM2w1RWtnMVRkSURNYzN6YjQ5OWQzTlp2NEp3?oc=5",
-   "published": "2026-12-24T10:51+07:00",
-   "feed": "gn_gold",
-   "tags": [
-    "Fed/ดอกเบี้ย"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "ราคาทองคำวันนี้ 24-12-26 วิเคราะห์โดย HGF",
-   "source": "GoldAround.com",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3MFR0RW1UVHhaSGU1Zm5VbjRsSjVmQkxpeExSSERJWThCS2p5cUZQOXdpYmtqZXZpSTVmdTJQbkd6R3FnZUdBSjhIdF9JSXd3NWZZWTRxUHR1SVN6SVdkdFhUNkM4SXNrXzdwd3E1eXVyZlFaUkxaRQ?oc=5",
-   "published": "2026-12-24T10:49+07:00",
-   "feed": "gn_th",
-   "tags": [
-    "เทคนิค/คาดการณ์"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "วิเคราะห์ราคาทองคำวันนี้ 24-12-26 By Ausiris",
-   "source": "GoldAround.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNDdVTVNUc2FzWmcxTU1lNXZkMGdJNjVhMTN2RTE3NGxFbm5xcUZLbzZ5X1l0NzRTN082OGd5bmo1M0VMNk1NT1VrTGVhUEFQN3B1R1lwUjVXbW1LTTE2azF3MXFsZFdRby12OGtzYnRqbE8wZjhfampqWTU5dFdXQlRaX1dMbEtReU92QTNNelJXZXIyaXJhc3dxajEwSGpzWXBWZmdyVQ?oc=5",
-   "published": "2026-12-24T10:44+07:00",
-   "feed": "gn_th",
-   "tags": [
-    "เทคนิค/คาดการณ์"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious By Investing.com",
-   "source": "Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS29tclNmQnNlaHNzR1lDMEtuWVR3LWcyTi1jU2RyM3RsSExuV2JfTEpZVDhQcFFmSkdxUWRlWVFmX25EbV91aVVSTF9JTzAwWFpUNS1lSWw1UVMzWHdSOExFMFhBcTdfVG9BeFg2aFFLRFhpQWZoWjdPb0FITmtTOHU1VENhZWZLb1k2U21jNkNUYmJ3SHAwUkxSWVlXQjRPWUV0SlppTlRZSHdHR3ZldnptUEMtU3lWWXB1OW03OGRaQ3J6TkVWcl9HaS1kLXc?oc=5",
-   "published": "2026-12-24T10:39+07:00",
-   "feed": "gn_gold",
-   "tags": [
-    "Fed/ดอกเบี้ย",
-    "เทคนิค/คาดการณ์"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "ราคาทองวันนี้ (24 ธ.ค. 69) ปรับขึ้น 300 บาท ทองรูปพรรณบาทละ 59,300 บาท",
-   "source": "ประชาชาติธุรกิจ",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZX3FUdmc0b09rTnBSYXZ3TE9tWVUwQnBYUUlBMTNuaVBoc0o1b29kWWg5Tkxyd3lmZW5LV3RnNFpVV1lJc1JfNHhHNWY4MFY1NHJQblh2RUp2dmM?oc=5",
-   "published": "2026-12-24T10:29+07:00",
-   "feed": "gn_th",
-   "tags": [
-    "ราคาทองไทย"
-   ],
-   "lean": "ทองบวก"
-  },
-  {
-   "title": "Gold Price Forecast: XAU/USD holds $3,600 amid thin trading on Christmas Eve",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcEk0WHdLczI4UGN6anRkUkRxRHF1MFRQenc1Q1RuVEJXYWxDeTk3U2J5STBUM0dSNEE2VEdOS0VGcHd3d0RZdVk5R2p6V21WV1lDV1JXQ1B1M2pERi1WRURhWldqRzBSX0tBZFFKRDlXX2ZXeU11cTF4R3pnLXlpRXowVWd6ZHdqV19JNy1lOVVhaEZfTEZpVzRDZEZyYkcxREdmY0xVTF91Y3ltMERvUEs2RENqd3JIZHdqamhn?oc=5",
-   "published": "2026-12-24T10:22+07:00",
-   "feed": "gn_gold",
-   "tags": [
-    "เทคนิค/คาดการณ์"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Japanese Yen gathers strength despite firm Fed hike expectations",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOODdwdUtBYTVPbEQ0dElrUVF2bHZXTTN2V2V6M2l1ekNNdFF1dEl3S3Q4VzREcUJSZUpJbmlDQ3ZubUNING16MHhmR2ZzbS1keWF2QmZxWE1LUS1PYnMwWnFzMjB4elpoT0dyeHRfRFpGeWM1UGVXZTFzT2d4WjJ4WFVRR1lENW0zdUdUOXdEN3IyUXhqWUp1TUtNYVpaVjkyX0N3OERXTUczZmM?oc=5",
-   "published": "2026-12-24T09:29+07:00",
-   "feed": "gn_fed",
-   "tags": [
-    "Fed/ดอกเบี้ย"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
-   "source": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTNfcVR1T2JTWVE2aGdFbGNFdmhoZVQwZFd1NlE0dXNUT3NZazF4dE16NVBrNFd2ZDJXMld3TzZDakpzWU0xLWRmalF6MG40TXYwSmZ0d282MEJEdldJbmt5aW9sNTRWUWVPaGlmcHhkclZyaTExVkkyUENjUlZsZ01YNkJhZHpoWG1vRU44LWk4TmRKRDlZbEZNVjBXeUYtaG5uTlllbWs5a1JjVW90aGNFNFUxc3YtS3ROU2xTRTlaQURnSFdvOFdFZHMyc1FCNHdB0gHYAUFVX3lxTE9hMjBJbXNTdUVIQkhHbE8tVklNU1ZrTGpJM3ZlUDFrYXpMVVprRFNuMkUwUFNnVUE2RW9kMV9qUU1EY0YzNXEwa3VvUTFnclh3d013LTE5MV9TcG15VkZJaEhGNlRGRUFSa3pLREhBWmZELWpIZEhSeWJVbWRVUGQwNHdISVY5Yml2VWlKWGtVZV9rZGtuOFZXcS13M0xIazZDVDl6eUQ4clpQdVFodl9SRXotRjRhWFJ1bUVqRm1zWkdwUWNpdC1IZ0paaTVPZ1hpUWtUQUt2Vw?oc=5",
-   "published": "2026-12-24T09:09+07:00",
-   "feed": "gn_gold",
-   "tags": [
-    "Fed/ดอกเบี้ย",
-    "เงินเฟ้อ"
-   ],
-   "lean": "ทองลบ"
-  },
-  {
-   "title": "'Biggest problem isn't China, it's the Fed': Trump lashes out at central bank over interest rate hikes",
-   "source": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZGlsYnIyYWxZTXg0VGo4SGFma1pqZXFPQ0lkTmE5U0plcDNBaUtfd2FoZ3pudTJhN2F4OVdnU0lQNDB2cEtoZURvTUlUampLcnBVUFNVOUtuc1hXODVGaGZjMjVVVkxfaVlUVENlQ1J1czlLQkdSVUpyZlFJU0czUHJ4UHMtaTdOcmwxXzdGck9NbklFWV9zeW55R0JMM0ZQcEs4Y3NmZHdGNGtaT0NDenZSc2VzTmxOVXhRTnhabFBtTzQ1WTJOVW9tRFNhbE5MTnAzRWVkeFZKUmJwOHR6MllZQktBcXluNlZTRkF1ejJPMVd4U3VoQW1SVkoyRWw5UkRCYlVTbEV1MktR0gGSAkFVX3lxTE45Ty1LYUdSSTZ4RXNkd0VoLW9mSTlqUkFSOHgya2ZYZXdDSWJuWHIzX1U4UU0wcmdDVmdHLVJsZVdoc29XYzJlaUEwRjBBcGVLVlBMWi1QMjFiR0I2UjQ4cUNiSWd4eElKWlc4dEJWM3hrS2Zta19GTkctdl9jQ01CZTh2VmpFUkc3TkV1TUhBM2VhMWVXSWJ3c1g1cmxwOUthSW9EdHRKY2ZZWURiRmY1eV9XNWJIaU5TcDdqOHJEMjAwVFhVQ2FDMjR0a2x3UnVnOVVSQ3BpWmYzcU1MdU1DZ0Z2NXJOXzFiaFQwM2RQY20zM0JHYVBhUjlpazkwRFVhSGpkOG1YQ1R0T2VqbS1IWWc?oc=5",
-   "published": "2026-12-24T08:40+07:00",
-   "feed": "gn_fed",
-   "tags": [
-    "Fed/ดอกเบี้ย",
-    "ธนาคารกลาง"
-   ],
-   "lean": "ทองลบ"
-  },
-  {
-   "title": "One miner dies, 26 rescued from flooded Bolivia gold mine, local media says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMzlmdHdHa3cxQURuTXliZGF0VEsyNl9mU3dNczAxQ0tTSzEwV01Qd3ZIeHg3MnFpLUtfNGd1N0pqTWlvNlpXUnhsRmVnMlRaQktCZzN0ZXphVGJfelItUGF4TV9sUDRCSUtpUXROMkk5TWlCZVBzWUxBU3lwck93QjlNVVdFSE9CNl9FMURfWXluRjlJQWlXRG9fbm1SV0xD?oc=5",
-   "published": "2026-12-24T08:04+07:00",
-   "feed": "gn_reuters",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Gold News: Spot Gold Tests Tuesday’s Low as Hot PCE Keeps Rate Hike Bets Firm",
-   "source": "FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMHpfbHdYMDU2SndCclpVQWxTYVYyWFBjMlBDNG5yX1YzQWZBajBYTnBUTnlhZXl1ZlBfZF95NlFPdkRrdl9sei10Vk90V0dhWUtrc1UtSmZuVEllNFNOaThaSHJaeHRQbW0tWHU3UFl2eGtSNzdsVW9FREt5T0dueXFwQ1FocjF5QlBGeDQtemZ1ZHlYdnNvMUFWc1g4WDBJRnZVSHNVQ3pYWTZ6WTRoVE9YdmdRU0hCY29NQ2YyZF9wc1V3?oc=5",
-   "published": "2026-12-24T07:49+07:00",
-   "feed": "gn_gold",
-   "tags": [
-    "Fed/ดอกเบี้ย",
-    "เงินเฟ้อ"
-   ],
-   "lean": "ทองลบ"
-  },
-  {
-   "title": "Gold futures closed above $3,631 twice. What did swing traders gain by waiting?",
-   "source": "investingLive",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWXo3bGVsSFNEYjllRzlfN0pmZ3JTNjdZWFhSUGZpdThzSGlRRFlzUHViWTcxMlY5cmRWUXRDaDFyNkVub3NXN1NsbGpyOVJyMUdqYU9xaXFWNmFBZ3o5bnl2X1dsUEh2RjhxT2k3V2U4MENVbmFlT1ExNEo5bHdJbGl2akE5bExxZmNZczlvb2FmUkNFd3Q2Mmd0Tjc3Znd2UEVscFYtVVBWNkJTU3ZzaHRaR2M0UQ?oc=5",
-   "published": "2026-12-24T06:49+07:00",
-   "feed": "gn_gold",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Gold recovers after US inflation dip, and major banks see $4,500 to $5,000 by late 2027",
-   "source": "investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3RjaEVDWXRCeUptREVUTkRkNWdWS0JGTENNcEtnbE1uLTZBNWU0ZDJnMzVwZEpnNVhtV1B5Umo2ejdKYkh0QjMxT2FKbjA2WWQydGlTLUp3QmZVSlBKTlN5dGRRRnFWMlVUeWZXVEJvamJqQl9Waml2UEYzRTc2bktMRnVfY0VoVGpDV25WV1JUSjNuRnNwa3VJbVVHbF9sZUowdENPZGI5UEdQejE0V0ZUMXIxamJXeE9PcFdoU04?oc=5",
-   "published": "2026-12-24T06:16+07:00",
-   "feed": "gn_gold",
-   "tags": [
-    "เงินเฟ้อ"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Precious Metals Prices Canada | Gold, Silver, Platinum, Palladium, Rhodium in CAD",
-   "source": "Kitco",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqalFQMEJZcTRGQUUtck45dzl5MEtzYmFhZURNVVU1NnFwcXZuNG9MQnhoenNBc28yV2RHU18wM3BuT3RpRnJPQ0FKbkNzMmlLbWxUUmduQjdPUFpGSkt3?oc=5",
-   "published": "2026-12-24T06:07+07:00",
-   "feed": "gn_kitco",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Fed seen hiking in January, but big banks are 125bp apart on where rates end 2027",
-   "source": "investingLive (ForexLive) RSS",
-   "link": "https://investinglive.com/central-banks/fed-seen-hiking-in-january-but-big-banks-are-125bp-apart-on-where-rates-end-2027/",
-   "published": "2026-12-24T05:30+07:00",
-   "feed": "investinglive",
-   "tags": [
-    "Fed/ดอกเบี้ย"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
-   "published": "2026-12-24T05:00+07:00",
-   "feed": "gn_reuters",
-   "tags": [
-    "Fed/ดอกเบี้ย",
-    "เงินเฟ้อ"
-   ],
-   "lean": "ทองลบ"
-  },
-  {
-   "title": "Gold will rally on currency debasement, silver set to outperform, PGM prices could rebound on supply dip – Sprott’s McIntyre",
-   "source": "Kitco",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcGVWeUw1OWhfNzFPMHYybjlhcFNrQmo2TkEzeEtpNjMyeXFwRFI2RmRNMzU0cUd6VnZpdC0tbUxzSGJ1RjVycmpRTXNITW41dk5HV2VadEdkbnRMSDVKWklsOVZQMlBma2UyNXlUQk1KOXJhbWt1V1pCRFNncFhiWWRXM2lDcVBzTzNURVRrMU56N3VDdUg5d1h0ZWc5LUNiUW5maTNWM1JobWtQOVNQWTRuM2pSeGoxTVcwRg?oc=5",
-   "published": "2026-12-24T03:58+07:00",
-   "feed": "gn_kitco",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "ทองบวก"
-  },
-  {
-   "title": "Gold reverses higher after testing December lows. Can buyers reclaim the former floor?",
-   "source": "investingLive (ForexLive) RSS",
-   "link": "https://investinglive.com/commodities/gold-reverses-higher-after-testing-december-lows-can-buyers-reclaim-the-former-floor/",
-   "published": "2026-12-24T03:38+07:00",
-   "feed": "investinglive",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "ทองบวก"
-  },
-  {
-   "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-   "published": "2026-12-24T03:05+07:00",
-   "feed": "gn_reuters",
-   "tags": [
-    "เงินเฟ้อ"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Gold price extends decline as US data bolsters rate hike bets",
-   "source": "Mining.com.au",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KVXNpUDYwRzV1cHdIczN2YnNvUC1BVWRKb3FCSW53a0pNcXR4NWtRbHhnRDF2bTNzY3hwUVZKUWhOODdiOFpvalppRW5zUWtkSlBKUUhNODdnUUVqcnBVXzljdVJvQjB4elBMcXlUdU0?oc=5",
-   "published": "2026-12-24T01:19+07:00",
-   "feed": "gn_gold",
-   "tags": [
-    "Fed/ดอกเบี้ย"
-   ],
-   "lean": "ทองลบ"
-  },
-  {
-   "title": "Mako Mining signs C$403M gold stream deal with Sailfish Royalty",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSUdHYWszckdBYTdsdnBnT1BKRUpkLS1kZUFfcTZ1cFZnZV9MNW5fb3VZRnpEY2c3NEpSTVdMSVRZb001X2NGWUFNdFRtcUhkOEdZV2IwMXVsaDFOak5wRXZ5Q3NMS2VmRjhkbWl3Qzg5NkdreDN0b2tHellhX0JYTjdqSHhPeHN2dGJxdGpXcXc2enh4RjVwQjRzV04xQkM0ZW9NaTJ6TWlZSUF5dEJrdnhSalExVnFJWktBb2JIYUtKbnNa?oc=5",
-   "published": "2026-12-24T01:14+07:00",
-   "feed": "gn_gold",
    "tags": [
     "ทั่วไป"
    ],

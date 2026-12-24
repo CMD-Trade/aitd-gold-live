@@ -1,84 +1,84 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "auto": true,
  "source": "อัตโนมัติ: OKX XAU-USD spot index H1 (public REST) — High/Low เมื่อวาน, Pivot, เอเชีย, swing H1/H4, เลขกลม",
- "price_at_build": 3591.07,
- "price_time": "23/12 11:33",
+ "price_at_build": 3638.1,
+ "price_time": "24/12 11:39",
  "zones": [
   {
    "zone": [
+    3687.5,
+    3690.5
+   ],
+   "type": "resistance",
+   "score": 3.5,
+   "note": "High สัปดาห์นี้ 3689.15 · H4 swing high 3689.15 (21/12 06:00)"
+  },
+  {
+   "zone": [
     3641.0,
-    3645.0
+    3646.0
    ],
    "type": "resistance",
    "score": 2.5,
-   "note": "H4 swing low 3642.05 (11/12 09:00) · H1 swing low 3644.13 (21/12 10:00)"
+   "note": "H4 swing low 3642.05 (11/12 09:00) · R1 3644.92"
   },
   {
    "zone": [
-    3629.0,
-    3632.0
-   ],
-   "type": "resistance",
-   "score": 6.5,
-   "note": "High เมื่อวาน 3629.95 · H4 swing low 3631.00 (04/12 13:00) · H1 swing high 3629.95 (22/12 06:00) · R1 3630.10"
-  },
-  {
-   "zone": [
-    3611.5,
-    3615.0
-   ],
-   "type": "resistance",
-   "score": 5.0,
-   "note": "H4 swing low 3613.66 (16/12 21:00) · Low สัปดาห์ก่อน 3613.66 · H1 swing low 3612.41 (22/12 03:00) · H1 swing low 3614.02 (21/12 21:00)"
-  },
-  {
-   "zone": [
-    3598.0,
-    3601.0
-   ],
-   "type": "pivot",
-   "score": 4.0,
-   "note": "Pivot รายวัน 3599.39 · ปิดเมื่อวาน 3599.54 · เลขกลม 3600"
-  },
-  {
-   "zone": [
-    3588.0,
-    3591.0
-   ],
-   "type": "support",
-   "score": 1.5,
-   "note": "Low เอเชีย 3589.73"
-  },
-  {
-   "zone": [
-    3567.0,
-    3570.0
+    3620.0,
+    3629.0
    ],
    "type": "support",
    "score": 8.5,
-   "note": "Low เมื่อวาน 3568.67 · Low สัปดาห์นี้ 3568.67 · H4 swing low 3568.67 (22/12 17:00) · H1 swing low 3568.67 (22/12 20:00)"
+   "note": "High เมื่อวาน 3626.18 · H4 swing high 3621.09 (22/12 21:00) · H4 swing low 3628.10 (18/12 21:00) · H1 swing high 3621.09 (22/12 21:00)"
+  },
+  {
+   "zone": [
+    3611.0,
+    3615.0
+   ],
+   "type": "support",
+   "score": 10.0,
+   "note": "High เอเชีย 3612.03 · H4 swing high 3613.07 (23/12 13:00) · H4 swing low 3613.66 (16/12 21:00) · Low สัปดาห์ก่อน 3613.66"
+  },
+  {
+   "zone": [
+    3605.5,
+    3608.5
+   ],
+   "type": "pivot",
+   "score": 3,
+   "note": "Pivot รายวัน 3607.21 · H1 swing low 3606.81 (24/12 08:00)"
+  },
+  {
+   "zone": [
+    3581.5,
+    3584.5
+   ],
+   "type": "support",
+   "score": 2.5,
+   "note": "Low เอเชีย 3582.92 · H1 swing low 3582.92 (23/12 11:00)"
   }
  ],
  "prev_day": {
-  "high": 3629.95,
-  "low": 3568.67,
-  "close": 3599.54
+  "high": 3626.18,
+  "low": 3569.5,
+  "close": 3625.95
  },
  "week": {
   "high": 3689.15,
   "low": 3568.67
  },
  "pivot": {
-  "P": 3599.39,
-  "R1": 3630.1,
-  "S1": 3568.82
+  "P": 3607.21,
+  "R1": 3644.92,
+  "S1": 3588.24
  },
  "asia": {
-  "high": 3627.61,
-  "low": 3589.73
+  "high": 3612.03,
+  "low": 3582.92
  },
- "bias": "H1 ใต้ EMA50 (3615) · Daily ใต้ EMA20 (3669) — อัตโนมัติจากราคา ไม่ใช่สัญญาณ",
- "generated_at": "2026-12-23T11:33:36+07:00",
+ "bias": "H1 เหนือ EMA50 (3613) · Daily ใต้ EMA20 (3657) — อัตโนมัติจากราคา ไม่ใช่สัญญาณ",
+ "generated_at": "2026-12-24T11:39:53+07:00",
  "_format": "zones: list of {zone:[low,high], type: resistance|pivot|support, note, score}. prev_day/week: {high,low[,close]}. Prices = spot XAUUSD (OKX index)."
 }

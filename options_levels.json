@@ -505,14 +505,14 @@
  },
  "shfe": {
   "source": "Shanghai Futures Exchange daily option data (au gold options; proxy, not CME)",
-  "source_url": "https://www.shfe.com.cn/data/tradedata/option/dailydata/kx20261223.dat",
-  "data_date": "2026-12-23",
-  "exchange_update": "20261223 15:21:12",
+  "source_url": "https://www.shfe.com.cn/data/tradedata/option/dailydata/kx20261224.dat",
+  "data_date": "2026-12-24",
+  "exchange_update": "20261224 15:22:15",
   "oi_note": "OI at the SHFE day-session close (15:00 Beijing = 14:00 Thai); oi_chg = official change vs previous day",
   "conversion": {
    "method": "level_spot = strike(CNY/g) * spot / au_futures_close(CNY/g)",
-   "spot": 3594.92,
-   "spot_time": "2026-12-23T13:59+07:00",
+   "spot": 3653.72,
+   "spot_time": "2026-12-24T13:59+07:00",
    "spot_source": "OKX XAU-USD index 1m close at 15:00 Beijing",
    "usdcny": 6.703,
    "usdcny_source": "ECB via frankfurter.dev (2026-12-23)",
@@ -520,126 +520,126 @@
    "series": {
     "2701": {
      "au_future": "au2701",
-     "au_close_cny_g": 777.84,
-     "au_settle_cny_g": 777.72,
-     "au_close_usd_oz": 3609.36,
-     "premium_usd_oz_vs_spot": 14.44,
-     "ratio": 4.62167
+     "au_close_cny_g": 787.4,
+     "au_settle_cny_g": 779.9,
+     "au_close_usd_oz": 3653.72,
+     "premium_usd_oz_vs_spot": -0.0,
+     "ratio": 4.64023
     }
    }
   },
   "expiries": [
    {
-    "underlying": 777.84,
+    "underlying": 787.4,
     "window_pct": 10.0,
-    "call_oi_total": 24913,
-    "put_oi_total": 28250,
-    "pc_oi_ratio": 1.134,
+    "call_oi_total": 22984,
+    "put_oi_total": 27887,
+    "pc_oi_ratio": 1.213,
     "max_pain": {
      "strike": 784.0,
-     "level_spot": 3623.39
+     "level_spot": 3637.94
     },
     "call_walls": [
      {
       "type": "call",
       "strike": 800.0,
-      "level_spot": 3697.34,
-      "oi": 3945,
-      "oi_chg": 428
+      "level_spot": 3712.19,
+      "oi": 3172,
+      "oi_chg": -773
      },
      {
       "type": "call",
-      "strike": 784.0,
-      "level_spot": 3623.39,
-      "oi": 1832,
-      "oi_chg": 519
-     },
-     {
-      "type": "call",
-      "strike": 832.0,
-      "level_spot": 3845.23,
-      "oi": 1759,
-      "oi_chg": -285
+      "strike": 856.0,
+      "level_spot": 3972.04,
+      "oi": 2343,
+      "oi_chg": -147
      },
      {
       "type": "call",
       "strike": 792.0,
-      "level_spot": 3660.36,
-      "oi": 1168,
-      "oi_chg": -146
+      "level_spot": 3675.07,
+      "oi": 1653,
+      "oi_chg": 485
      },
      {
       "type": "call",
-      "strike": 808.0,
-      "level_spot": 3734.31,
-      "oi": 1139,
-      "oi_chg": -138
+      "strike": 784.0,
+      "level_spot": 3637.94,
+      "oi": 1497,
+      "oi_chg": -335
+     },
+     {
+      "type": "call",
+      "strike": 832.0,
+      "level_spot": 3860.67,
+      "oi": 1315,
+      "oi_chg": -444
      }
     ],
     "put_walls": [
      {
       "type": "put",
-      "strike": 752.0,
-      "level_spot": 3475.5,
-      "oi": 3978,
-      "oi_chg": -262
-     },
-     {
-      "type": "put",
       "strike": 760.0,
-      "level_spot": 3512.47,
-      "oi": 3952,
-      "oi_chg": 666
+      "level_spot": 3526.58,
+      "oi": 3896,
+      "oi_chg": -56
      },
      {
       "type": "put",
-      "strike": 704.0,
-      "level_spot": 3253.66,
-      "oi": 3577,
-      "oi_chg": -583
+      "strike": 752.0,
+      "level_spot": 3489.46,
+      "oi": 2951,
+      "oi_chg": -1027
      },
      {
       "type": "put",
       "strike": 768.0,
-      "level_spot": 3549.44,
-      "oi": 1518,
-      "oi_chg": 376
+      "level_spot": 3563.7,
+      "oi": 2222,
+      "oi_chg": 704
      },
      {
       "type": "put",
       "strike": 784.0,
-      "level_spot": 3623.39,
-      "oi": 1505,
-      "oi_chg": -570
+      "level_spot": 3637.94,
+      "oi": 2192,
+      "oi_chg": 687
+     },
+     {
+      "type": "put",
+      "strike": 776.0,
+      "level_spot": 3600.82,
+      "oi": 1761,
+      "oi_chg": 753
      }
     ],
     "top_any": {
      "call": [
       [
        800.0,
-       3945
-      ],
-      [
-       856.0,
-       2490
+       3172
       ],
       [
        1000.0,
-       2364
+       2362
+      ],
+      [
+       856.0,
+       2343
       ]
      ],
      "put": [
       [
-       752.0,
-       3978
-      ],
-      [
        760.0,
-       3952
+       3896
       ],
       [
        704.0,
-       3577
+       3221
+      ],
+      [
+       752.0,
+       2951
       ]
      ]
     },
@@ -650,10 +650,10 @@
     "expires_at_th": "2026-12-25T14:00+07:00"
    }
   ],
-  "fetched_at": "2026-12-23T23:29:42+07:00",
+  "fetched_at": "2026-12-24T22:04:56+07:00",
   "stale": false
  },
- "generated_at": "2026-12-23T23:29:54+07:00",
+ "generated_at": "2026-12-24T22:05:08+07:00",
  "_note": "Option open-interest levels from PROXY markets (GLD ETF options via Cboe; SHFE au options). Not CME/COMEX data, not trade signals. level_spot = strike converted to spot XAUUSD (gld, shfe) or to Skilling US100 points (qqq: QQQ options, strike * NDX/QQQ - 5).",
  "qqq": {
   "source": "Cboe delayed quotes QQQ.json (Invesco QQQ ETF options; proxy for Nasdaq-100, not CME/NDX futures options)",

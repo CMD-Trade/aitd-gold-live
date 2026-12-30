@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T20:46:17+07:00",
+ "generated_at": "2026-12-31T03:34:44+07:00",
  "note": "หัวข้อข่าวและลิงก์จาก RSS สาธารณะเท่านั้น · หมวดและ NASบวก/NASลบ/กลาง ติดอัตโนมัติจากคำในหัวข้อ (keyword) ไม่ใช่บทวิเคราะห์",
  "sources": [
   {
@@ -7,15 +7,15 @@
    "name": "Google News (Nasdaq)",
    "ok": true,
    "parsed": 100,
-   "fresh": 90,
+   "fresh": 87,
    "used": 10
   },
   {
    "id": "gn_th",
    "name": "Google News ไทย (แนสแด็ก)",
    "ok": true,
-   "parsed": 20,
-   "fresh": 19,
+   "parsed": 19,
+   "fresh": 18,
    "used": 6
   },
   {
@@ -23,7 +23,7 @@
    "name": "Google News (megacap tech)",
    "ok": true,
    "parsed": 100,
-   "fresh": 45,
+   "fresh": 60,
    "used": 6
   },
   {
@@ -31,21 +31,23 @@
    "name": "Google News (Fed)",
    "ok": true,
    "parsed": 100,
-   "fresh": 46,
+   "fresh": 51,
    "used": 5
   },
   {
    "id": "gn_kitco",
    "name": "Reuters markets (via Google News)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "parsed": 100,
+   "fresh": 4,
+   "used": 4
   },
   {
    "id": "gn_cnbc",
    "name": "CNBC (via Google News)",
    "ok": true,
    "parsed": 100,
-   "fresh": 42,
+   "fresh": 45,
    "used": 4
   },
   {
@@ -53,7 +55,7 @@
    "name": "investingLive (ForexLive) RSS",
    "ok": true,
    "parsed": 25,
-   "fresh": 8,
+   "fresh": 9,
    "used": 4
   },
   {
@@ -61,11 +63,311 @@
    "name": "Federal Reserve press",
    "ok": true,
    "parsed": 15,
-   "fresh": 0,
-   "used": 0
+   "fresh": 1,
+   "used": 1
   }
  ],
  "items": [
+  {
+   "title": "Microsoft’s AI Monetization Push Is Gaining Momentum. Hedge Funds Are Taking Notice",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSzFUdF9YX0RQQWVidVJpaG55dmt4R2c2Z3NmM3RfdWtqc0VQdnlWYlFRMlo5NDFJOVZZVThpcXMzQURncFZWSlBlQTF1MzVrd1NWQ21pZE83ZWZDQlBzdUZZa2NKckhGRWJrNVkxbFdnSnNMODdHczJkaXRfQXNKQ2FwMU8ySXZQa0F4OVZMbFZ5d3JOa0RPampfSi1ONmJYY1QtVQ?oc=5",
+   "published": "2026-12-31T03:22+07:00",
+   "feed": "gn_tech",
+   "tags": [
+    "หุ้นเทค/AI"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUUxLc2xJT211b3Fqbkp3ZGllQXdhQU9rNGU3R0diMkRSRkZTeXFCUGs1NU9pZGl1UGZzSVJZRWtLLUNzNWQ4R0pUdnJwODI2ZFJWUEhER09wd1dpQW1jX0pYS1h1VnQ1cGc2ZlUtLVlRMU9uZDJIdnVHRTZZbU5UTnI5enBWWWd1bXhCS3NUTHMtaEZLUmtZd3REdmRNZFdoUGplVjV6UTRlMUg5NXBxdE1mc3JMV21ETnc?oc=5",
+   "published": "2026-12-31T03:20+07:00",
+   "feed": "gn_tech",
+   "tags": [
+    "หุ้นเทค/AI"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Hawkish Fed minutes reinforce case for more rate hikes (US10Y)",
+   "source": "Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXFSSUFXOFM5bnVrOFZTWFV2dFRBZWpzTk1fc194R3NkUzhhdi02OXFmazZSNk1tVnR1TXRVVU10Q0lCcmltTmxWZzUxVW94bGQxVlpOb1F6SVhLb0wyLTdMQVBxbndVUjBnM09UcDhGN0ZERnNFNzF0Um1xcUtmTFFtVTZ5dUE2clhtUUVLbUVlal8zVFVB?oc=5",
+   "published": "2026-12-31T03:19+07:00",
+   "feed": "gn_fed",
+   "tags": [
+    "Fed/ดอกเบี้ย"
+   ],
+   "lean": "NASลบ"
+  },
+  {
+   "title": "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
+   "source": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkE5RnRQdEZyMmdXeW5EZEtidTVSajZRR0R4UU1EZkhtaVZ5WDdpUjd1dm1raDZaeC1nOXJad21xc2VRc1VaV012Ui01NWZ6ZnlIZWtWcVpNVTBLQnYwMFB2S0VpcWlLdXFpeXM5eWpYODRCaVV5UnRBRWpobHdCT1lNMnBzdw?oc=5",
+   "published": "2026-12-31T03:15+07:00",
+   "feed": "gn_fed",
+   "tags": [
+    "Fed/ดอกเบี้ย"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "CDR's Series B Preferred Stock Shares Cross 10% Yield Mark",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPajJQTWREYlc4b0NQQWtOcW9EN1pSMW1PTnB1eHdkSW82QVppbXZLd0xQQXpuMGxGYUZaT05wcTY4UVJEN1FBbFk2U3VxNWZKLWVCVEd2SURiNjdJTnZJYklkRFpGUDB6UWstR0dRNWU3Y3ZnMzFpNTYyZGFhWTVXbmtraTc2aHBiWnVwcUtBYU1udw?oc=5",
+   "published": "2026-12-31T03:10+07:00",
+   "feed": "gn_nas",
+   "tags": [
+    "บอนด์/ดอลลาร์"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+   "published": "2026-12-31T03:02+07:00",
+   "feed": "gn_fed",
+   "tags": [
+    "Fed/ดอกเบี้ย",
+    "เงินเฟ้อ"
+   ],
+   "lean": "NASลบ"
+  },
+  {
+   "title": "Futures Basketball League set to debut in April: What to know about Nike's newest hoops rival",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU05FUFMyd1NmQ05DRENjR19BQUVGd0dwYm15M193QW82WnNoZVNGTUx5dHAtRWlsdGx3TXFKWVZjQklxbTZyTl9vdk9uVWY5OU1INGlVazZ1alp6SHhWWnlPZlB6OEVCelJJMXZKbW1UM3FLSEV6ZjBBWTJ6U2dRdXNHV1Z6QVBvODFZaXJmOEIxUTBjMC1xSmZJbFlLYTNpU2gtaXpHd09xNnhhdUlCOWc1ek9Qa0s0WjR6am1uV3JhMF9mVjJZTmhzekhKY3c?oc=5",
+   "published": "2026-12-31T03:00+07:00",
+   "feed": "gn_cnbc",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Most Fed policymakers see progress on US inflation as 'stalled'",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa3R1M1owMTNKZ0FDU2d5b2Q0QU5BWFdldDMwUXN5SzZmd2VYbUNjLXJDcGxCTTRXdlJMdTNIVlNDS2t5U2poT2t3SDZCaHBPLTFJemJqTVN6c3M1dzZGSEFoRU03VlVjU1hqclBncTI5ZDBxQzluMzBWZGFFSkgtd3NYRmRDajJRTC0w?oc=5",
+   "published": "2026-12-31T02:53+07:00",
+   "feed": "gn_fed",
+   "tags": [
+    "Fed/ดอกเบี้ย",
+    "เงินเฟ้อ"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2RKT0w1eW52eHFpSmtjRE5QLXJ5Z3FnQWFhaFdPbG1RSWtXQmFPRi1VRFgtbXJtbUdzcXhsQzJFbHlXNGdPeFl6cVZIWGJTV3VrZW5TTlNzdy1TUm5EcWk4UFl1dkRqVTFrUGYyM09CYU9sVU9KVEw2emduX0RlTUUwWi1EeVpncDVQSTNvbGxHczRoSjMyNm5FN2FPTGpmNm5nbEhYWWFfRlhTOVE?oc=5",
+   "published": "2026-12-31T02:42+07:00",
+   "feed": "gn_nas",
+   "tags": [
+    "หุ้นเทค/AI"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Fed officials backed December rate hike, signaled support for future increases after inflation ‘stalled,’ minutes show",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU0lzV3d5OUFmTVVIeHBNVFJuVnBSbTZmMjlVTGNVM1gxMU1aRWRIbWhzUG9nMWt2akFWVWx1Z3l2aEhMaVhuVmpwRWYxRkJIXzkyQmZjQWdNNFZHQkgtN05OT0tTTjBMdk16RUVrRnV0S0h5VVEyNVFJMUVRQjdlamZIQkxXZGpHLXViMFhPdjlPY1U4ajloT2NqXy14ZU9QRzl3eU9DalMwRXQ5SUV0NHB3T2lxX1ZaRFlIUEZSQ0JQOXZaX1I3dWprS1haSEtZNVlhTzJPMTF5cmNlcEhQQzNZMUs1eGpfMmVhR2FwZjk2RU5XZ2VCbnYzdXltUlNZYjM1WA?oc=5",
+   "published": "2026-12-31T02:42+07:00",
+   "feed": "gn_fed",
+   "tags": [
+    "Fed/ดอกเบี้ย",
+    "เงินเฟ้อ"
+   ],
+   "lean": "NASลบ"
+  },
+  {
+   "title": "Google’s Gemini AI code was stolen. Wall Street still doesn’t know how bad it is",
+   "source": "investingLive (ForexLive) RSS",
+   "link": "https://investinglive.com/news/google-s-gemini-ai-code-was-stolen-wall-street-still-doesn-t-know-how-bad-it-is/",
+   "published": "2026-12-31T02:39+07:00",
+   "feed": "investinglive",
+   "tags": [
+    "หุ้นเทค/AI"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMzBNVGFwQW5MZE5DQ0xwUGpTdG9yN0w2T1N1UU9MX1hpSUxuVU93cXYwVEdJcy1hSW0yQXZVVlNoelhKN1lGcG5yLW5CNlYxRm9yM2xLbG4zaElUbTgzaktESHdvVl9RZ2d3cHJ6T0txNGlkWjhnLUNjMTZFSVJxbzNrMVZoaTA0Z3JvOFFzZnQxSVhSeGVoSEwtTER4a1NZNHQtZ0RELUY3S0ZtbDUtdVBKRjBsT2ZsYWtvdExhWmw4UQ?oc=5",
+   "published": "2026-12-31T02:38+07:00",
+   "feed": "gn_cnbc",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Wall Street slumps as AI uncertainty flares",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+   "published": "2026-12-31T02:31+07:00",
+   "feed": "gn_nas",
+   "tags": [
+    "หุ้นเทค/AI"
+   ],
+   "lean": "NASลบ"
+  },
+  {
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wT9IBwgFBVV95cUxNbmtGQnpzU29lVXRpMG5OMXZDMDhpNnI0TkxaRkUwYTVDSV9GYTlGVm5rQnZiSzVZVUJKeHFiMWpJMHk4X196ZzJIUzBsWUhlRlhOMmdkZ3YzS2tVZm14QVdqb3VNYTdvWmp3MkpVclpROW1mVFRnNXllSmE2UzM5VDEzZ2tQbWpOVmVWYUNsZ1BuNDNXS3VqNGtUaVBSMGpIYVRUV09UdlJzWl9rQ2w2WkdlTk1QM3phY09qVlpHRHB3dw?oc=5",
+   "published": "2026-12-31T02:12+07:00",
+   "feed": "gn_cnbc",
+   "tags": [
+    "Fed/ดอกเบี้ย"
+   ],
+   "lean": "NASลบ"
+  },
+  {
+   "title": "Fed minutes: Almost all participants see further rate hikes as appropriate",
+   "source": "investingLive (ForexLive) RSS",
+   "link": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/",
+   "published": "2026-12-31T02:05+07:00",
+   "feed": "investinglive",
+   "tags": [
+    "Fed/ดอกเบี้ย"
+   ],
+   "lean": "NASลบ"
+  },
+  {
+   "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models, Report Says",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
+   "published": "2026-12-31T02:01+07:00",
+   "feed": "gn_tech",
+   "tags": [
+    "หุ้นเทค/AI"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Nvidia (NVDA) Rose $39.52 a Share When Jensen Huang Returned as CEO, Then Gave Back $30.12",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUjQ0QXNIUzBpbnVLc0pwaEp3blowUGF0RmJCTEkwalJQb0RiOHk1cVNMSXNEZkxrWnhPVzBJVXRYZXp0UWM4UVA0UVNHMUc3NTM3N29INDc0NENERmlrWE1OdHp2ZE54dFJlTi01T2hCMWItalNrQl9FX2RLWTFWRTdtUDBoU09vdEV4T0JtU2U?oc=5",
+   "published": "2026-12-31T02:00+07:00",
+   "feed": "gn_tech",
+   "tags": [
+    "หุ้นเทค/AI"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "source": "Federal Reserve press",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "published": "2026-12-31T02:00+07:00",
+   "feed": "fed",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "SpaceX: A $2 Trillion Losing Bet On The AI Bubble (NASDAQ:SPCX)",
+   "source": "Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVUVxRjNRQ1RBQ1V3Z19kaXhFMTVHb2dzaDVqNE0yeGdjaTZ6U1NkdWRUeE12M2hXZTJIbGJ1WElNWl9ZNjAxa3d1NzF5V29PTEcwTEJ5OEY5X3VPYnZTWW82TS1ST1psRFhYcFEtOE9WQ0ZJVEQ4aEU5eVo4Y1U3VkoxS05NbEMzVl93QXBrYUZmQQ?oc=5",
+   "published": "2026-12-31T01:59+07:00",
+   "feed": "gn_nas",
+   "tags": [
+    "หุ้นเทค/AI"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "FOMC meeting minutes ahead. Stocks under pressure and near the lows for the day.",
+   "source": "investingLive (ForexLive) RSS",
+   "link": "https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks-under-pressure-and-near-the-lows-for-the-day/",
+   "published": "2026-12-31T01:55+07:00",
+   "feed": "investinglive",
+   "tags": [
+    "Fed/ดอกเบี้ย"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMks4NmpJbFZZMW5td0VfQVdXNmZONlNHeG1PZm9wV3U5Y05BaE9rcnA1Rm5qcE5YMkFVazZwblAzR2JqRHo1eUwtQy0xTWNVVUhfSjBMaXJfTFZZRVI1QmxwVDcwcVplX0xtWnV6MmhvT2pRUHJsOEgybkFfYkxLZlViNEE1eHo0enJlOEFJXzZZRzZTZHJoTjBHYnpjOGo2UXFmeFVfRXpsV29HbFc2Vm10elYzUktoQ2YwQWJFckhoLTFiaFhnYm1lVktoc0pSMGZxcGw5NW16aWxZdGppek1sVkZGNU5ITDlNNy02TGU3UjdBTXc?oc=5",
+   "published": "2026-12-31T01:50+07:00",
+   "feed": "gn_tech",
+   "tags": [
+    "หุ้นเทค/AI"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "My Top 3 Stocks to Buy for 2027",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fRWgtTUFhNkM2ekpSRVZLQnF1eXBxN2FDcGVQNGZsZkhzUWVHMDNKaUp0SnFxWWJfRDBUbm9vWVJ5Wk1SM0Y3UldCTEhZMXFjUTl2emtCdmtEeGJ1bjYyMzNkZW8xdWs?oc=5",
+   "published": "2026-12-31T01:35+07:00",
+   "feed": "gn_nas",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "The market is shifting away from growth stocks. Here's what to watch in 2027",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTh6NDN0T2ZNQzNkLVFWYkJCeUExSDBoa1M0dUNVZ1N2UDF6eDBjQmpLa2FQVUo0QmFPUE5ncnh6ckttTGhWX2w3bjl0M1dUc0Q1NC0tdTh3RXc1OWV2dnU0bjdMS1ozcGxzUnNrSTdETEIwbXJMbGtKSnQ5SndLVnNmQ1RmWnREQ3VkaHJ2S0xkYzVfWGVjcjhfYjJzXzhZQjh6WmRVUUlMWXRQMFRocQ?oc=5",
+   "published": "2026-12-31T01:00+07:00",
+   "feed": "gn_cnbc",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "S&P 500 ปิดลง 0.2% ดาวโจนส์ -0.1% Nasdaq -0.4% เรือสำราญหนักกว่าดัชนี",
+   "source": "Head Topics",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZS1VabXNLYm4tRG4zTXdUM0h6d2JIWktpQ0VaZU0xRll6TWsyTUJ4ck1IelFERzNDc3lFTld0UEpDNWVCMkN2MDBsTFB2d2RCM2tlUHJNQTMwVkp6TUEyOVZXdjl5OV9OdVpvMQ?oc=5",
+   "published": "2026-12-31T00:54+07:00",
+   "feed": "gn_th",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "‘ดาวโจนส์’ ร่วงกว่า 200 จุด บอนด์ยีลด์พุ่งกดดันตลาด | The Bangkok Insight",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IR05ZVTF3SnVYS0xpTXNyUi1GU3djWk9tQWJxRGlTa2UzWmFMT3Jva0xjN0JOQ2VKWUhITlZfa2tRdUFwRUxSZGp3dFF2ZjNmamNsaFRndnFBQ1VhTThzaV9DcGV0RFpvOXV2SzQ1SFhtNGtOT3NMRw?oc=5",
+   "published": "2026-12-31T00:14+07:00",
+   "feed": "gn_th",
+   "tags": [
+    "บอนด์/ดอลลาร์"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "European stocks rise as US stocks slide",
+   "source": "investingLive (ForexLive) RSS",
+   "link": "https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/",
+   "published": "2026-12-31T00:11+07:00",
+   "feed": "investinglive",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "Royalty Pharma: The Market Is Discounting Too Much",
+   "source": "Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRWJjYjJLa0QxRlFpWTlzdzhDbzg3VXlfZDg0ZlYySWxBOFBxWEV6QXpub1o1Z3lpa3Z0VnFwQW5JcU1KU3lxUWFHaTNXV0tMRDRNTFkxdmwxcThaZFVOdkJLejhfMk0zQ3dXX3VoNVV3STc3YWRiRVktR243NEFleEUxdzJSNTlNb2FiaTI3S3prYTJR?oc=5",
+   "published": "2026-12-31T00:01+07:00",
+   "feed": "gn_nas",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "กลาง"
+  },
   {
    "title": "Tesla 2026 Deliveries Could Snap a 2-Year Decline. What It Means for Tesla Stock",
    "source": "Barron's",
@@ -93,305 +395,6 @@
    "source": "Benzinga",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDIxT1JOUnY2SnhXMWNPb0xaRWFXNERYMkNKTXBDeDZiWEI4N1JTRjlRQ2l2U1FuSTdSZFl2eFZfZFhsb0dVVE5pTlUxQ1BNSU95VVAzMFRBUG1KS1BuUktqUFN3M19NZWRiRzByYzlwX3F0UlQ4bWFRaGY4eVpwbHlBSjV5WDE1ZTZlWWdOaDNJMTBXeFFsZGdrazBMYV9keDBBN3FvOVdRTTZZ?oc=5",
    "published": "2026-12-30T20:32+07:00",
-   "feed": "gn_tech",
-   "tags": [
-    "หุ้นเทค/AI"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Why this strategist favors Nvidia and Broadcom despite tech fears",
-   "source": "TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVnNvTzQtaTktNVlkMm93Zk9sV1FvZ1Q1RG9xX1RfSWFMYVRUbjFLc2VkTnNJM2RiLWR1WjQ3a3FXQ1VPckozSlZyRTBnWmREX09Edm1FZEloQ2UwYzBHdWZ3eUFWOFlpSjVodTl1Ymo2bkJPcmY3aFBuelBQMjNSc3Jvcm9YUEdzYzBhcm1ta2E4X2hhVEZtbzNhUXBJNnVMTV9r?oc=5",
-   "published": "2026-12-30T20:25+07:00",
-   "feed": "gn_tech",
-   "tags": [
-    "หุ้นเทค/AI"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWREVU5zZjZ4SXdkakExMDR1RjA3S055dldPRUhoODIyOGl6VExVQVVKN2hpbzF0TEw4WFo1enNhcl9HRXhRdHRIOVJ0dUUyU21nMVo5R2NNcmRvNlJpcFdKbjhEdXNSbVg0OHhxcnVXdDhKYmNSekRqMWRLQzFDQ1p3RmhzTWF2V1otallvaDlLNEJPYU5WUTZ0azJuWFJmcW5GSUZQY2c5bkx1RHVZTUxxanNMZW1DUlHSAb8BQVVfeXFMTzlDRmhlOXdTMGZpMVpTLVFsWnZ2eHZ0dmhSajNaMlJfTlNLbHJoOVo4eFF3aFBrc05mb2wzWkNCTGR5NDROc1lxMV9ROERzSTBvMU0ySVQxTnZNdWpOdzVVTy1wTGpobmxEYWFYQ0ViYl9SajlyY1RmWFpwVHRFSUV5SlhsNGowV19hYkFGck9oakVYMGxCa2pHSFhWNUVyX3IwMkF4cWlHZ1hfMWgydUszUk1GSG55enAxRXBMOUU?oc=5",
-   "published": "2026-12-30T20:15+07:00",
-   "feed": "gn_cnbc",
-   "tags": [
-    "หุ้นเทค/AI"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "World stocks, dollar steady ahead of Fed minutes",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-   "published": "2026-12-30T20:07+07:00",
-   "feed": "gn_fed",
-   "tags": [
-    "Fed/ดอกเบี้ย",
-    "บอนด์/ดอลลาร์"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Japanese Yen trims gains with Fed meeting minutes in focus",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWpYYUExcFg5TlRFeUs2dGxzb1BON1lEN1czRFVGYVJQVklOSGsxOWJuLVlTMXlmeVJ1U3p6aGFaSFlOakF5eXVLRm1uRnZvck1lS0xscnFkT011X0E1azQyeHF2QVFndElsNmRNNy15TlVnaDRBbGhxTXE1Z1hfVjU1MnZzS3d5YjFTbU53aG0wWHphN2cwdTZNem1qWnM3WEt3?oc=5",
-   "published": "2026-12-30T20:04+07:00",
-   "feed": "gn_fed",
-   "tags": [
-    "Fed/ดอกเบี้ย"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Nebius Doesn't Look Like a Safe Stock. But Here's Why Investors Should Still Keep It on Their Watch Lists.",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdU40SU04M2JDdnVsUGxLRkVkUGMtSWVqUGZFTjFBR1MtUzBiaTNGRkhYaVNJV243QU0tR29NS2NSQ1ludGFuOXRCelV3V0FMSGZoV1NmY3BGT3c3MTFjNnhxRXF0OEktQjBhLWxOdjcxb2JaMWJuNGNwaTJwQmlGb1NFWDI2Y1dxMEd4OTlnSkhyVkN6QnhLb3JBMlRPRm53TnlBQWZvQ1JhX1dUSjBoQzJFYUZXbW1DRUtGZw?oc=5",
-   "published": "2026-12-30T20:03+07:00",
-   "feed": "gn_nas",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Tesla Stock Faces Rare Yearly Drop as AI, Merger Hopes Atrophy",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZldDaVQxemJnNnB0SllzU1ZFeTh1eWtfMGdIS2szUXBVVjEtZGFRaGFZc2ZmYmdRZTRudk4yYkF3YkU2aFJTNVNzelRxNFkteE1KcVE3Z2dZc1g0TkE2bEZWaENCWHFDN2VDcWVYZ19RUkZYbWlrTEdqQzVScW5VS1pRTi1pQUQzTWFUcmFoRklZTjJsX2c5UHhUSEFRMmwxdzJLQXB4VWtaWGZpanJWQ2tB?oc=5",
-   "published": "2026-12-30T20:00+07:00",
-   "feed": "gn_tech",
-   "tags": [
-    "หุ้นเทค/AI"
-   ],
-   "lean": "NASลบ"
-  },
-  {
-   "title": "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-   "published": "2026-12-30T19:47+07:00",
-   "feed": "gn_nas",
-   "tags": [
-    "Fed/ดอกเบี้ย",
-    "หุ้นเทค/AI"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Apple Stock (AAPL): Forecasting the rally after an Elliott Wave flat correction",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWGJqZGtmNVFjVG9fd1hTRlpCNWttNzBnMXlheVFiNUFRX0RiY3NvTkJ3TEwxd2h1TWVGZGV3T1p0QVpNcG9LNWMwMXFCeXNqZ2VPY2dpdXJXOUo2WHBxaFRRYUdQel8tLUNtUzFuVktwdFYzSEJad0lzX2FhZUhvQ2hVMWFiMV9DRTRod2lGdEFiYmdUaV82ckdELTNyZkxBSXR0NEJGNU00eTdLcXE1M081QzBlUGdMd3dV?oc=5",
-   "published": "2026-12-30T19:46+07:00",
-   "feed": "gn_tech",
-   "tags": [
-    "หุ้นเทค/AI"
-   ],
-   "lean": "NASบวก"
-  },
-  {
-   "title": "AI capex slowdown could cool stocks and growth: OnePoint BFG's Boockvar",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSm5fRktpamszMXo4Ujg0ZWFTZnhoN3NXSzV3Vm9jYlRtSEhyNHhBcnVvQnUtTkZDMWhYeXVfc0xZQVBjbzMxZk1HcFphZHp4ZTI4bnRhaHc5czJubC1mdTFOdTA2c2pNWEdJTG5pd3FMRjJlQnBBSW8zbDgtdDFMYndvcU9BRVlaVlRJdndCdkRwTEZYYnZzNGNlS2MwTXVPMldISnpsLVVCTjBjX1cwS0Vn?oc=5",
-   "published": "2026-12-30T19:32+07:00",
-   "feed": "gn_cnbc",
-   "tags": [
-    "หุ้นเทค/AI"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Got $1,000 to Invest in 2027? This Top Financial Stock Could Nearly Double Your Money By 2031.",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUnd3LXVJMkJ0SmZ4NHFodmN2VzNkekRPaXFKamhWa2MzeTExRndVb0o3SnFXXzk2NzFoVXhFdUVKRW4tQUt4eHh5c2VUd3FscGxxNVh4UmQ0SGJqSkNZaXRia1VlMkZMZWlrWlhSZ2ZVZFNXSktBdUZ5akltM0ZveXR5Uk9lMDNBdGI5dGd6RUVvMmNEbl9WRUZsMGQ2dHNNSjFHUXlwWEU5MkVC?oc=5",
-   "published": "2026-12-30T19:25+07:00",
-   "feed": "gn_nas",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Is the stock market open on New Year’s Eve 2026? NYSE, Nasdaq and US bond market hours on December 31 and when Wall Street reopens",
-   "source": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdE5OcUo5RFI5U1FJRE1SRGRIMmNfQ08yVnVncjVOdWJBMTUwMWNjMHZsbUVSZkNGV0p5V3F1bUYzUjRzMENPNFhLTGptcnRUWUFRUHhVMXE0bWtLdHlwRGx1UjlIQ0l4a1ZxTU4zZlBlMVlnSGYzNXBPd0NfenFVYUJNd0xGc0ZQRHE5UzlyVmdyRHY4YVc2QUhBWFRUNGNQWnF3OFhCRkZTZV9XNmhyWjRqd3JnVk9iZjZvNEM1ZWtrX3R4R1ZXMWJUc0pPd1BSbUVPRjV5WHZNRXpvX1hxTW1B?oc=5",
-   "published": "2026-12-30T19:16+07:00",
-   "feed": "gn_nas",
-   "tags": [
-    "บอนด์/ดอลลาร์"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Dan Ives Has a Stark Message for Nvidia Stock Investors Ahead of CES 2027",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaUViTUh3Zm9VTU1nZ3BLOUg3T2ltRzB3U1dsUjZEODdmVEgtNXJLcFcxYXZlcFo4aXZFenlXR0E4eFItekRqTktyRFByX1lka005SEZfeUhMRXJLalhUNTM0WlFERS01V01vaXBYMk5UaGs4Nk1ZcTFHSTZrLWhUMXJzQTc2MlJ6d2ExV21WQzFXNWw1TVluN05FRjE4VlExQ3JaS2RmNzNvZDFJXzR6VTBza0hYUTl1OWtTZGtrZElTang3MFU2Rk5nZ2Qwdw?oc=5",
-   "published": "2026-12-30T19:11+07:00",
-   "feed": "gn_tech",
-   "tags": [
-    "หุ้นเทค/AI"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Mendon Capital’s Anton Schutz sees opportunity in underperforming bank stocks",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMFB1XzU4OWp0dVV1ZTJCYUJqcFduVEkwUWhVQzJJM05LWnhXNzZYUGFwUEw4WkNmUmNfODFlU25hMDNaUjhseTNyN3RLc29xZm5VRURRbjhHdERZdTNTa2xDVnBsNHVsS0FGR1RLbzFoZ05IMUwyN1daOUxGQ1IyRmpmb21GM3Z3dGJmeDg5T3hRaDJXdjJwbVFnN1dZZlNOXy00ZkxycU9vTWQzcXlobnpYamRYYTdzZlZF?oc=5",
-   "published": "2026-12-30T19:10+07:00",
-   "feed": "gn_cnbc",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Swiss Franc holds steady as traders await Fed meeting minutes",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVFIwekhWMGt2VVRUTG9wWGc4M1hPOHczQnFIUGVYSmlWajlKVVN1ajcyRHFQekhrb0dFWEdzOGt0RlR4VExXYl9aN2xjd1kxMl92RmpmaG1ZRXhDYTdva0MwTWx5bFg0TjdTN2RrQzhCa2N5Vm9IQi1GVDJSb2p4YThFYTlHTzZtMzdjRXY2VHp3RDVNYXpadXJHblphY3dHcXpMMXZ1TQ?oc=5",
-   "published": "2026-12-30T18:59+07:00",
-   "feed": "gn_fed",
-   "tags": [
-    "Fed/ดอกเบี้ย"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRjhDb0gxWmZfYjVPWGlRUmNoU21pS0tENlgwS2pYTWd1N3ZNbm16VWdwcm0yaUxkNEliTU9XM29ZdkEzc0cwcGpPQzNSdHoyQ3A1SGowanp2ckcxU3pDV0dvZXZORWc5X0FWRG9yWHc0WGZKVTZTQUV4c0hyVDJ2NlBrVmdXM0Vhd1F0VVJtZF9UbklUNmo3R1JQbHdhc3MySmlIWlp3UEtXaVFrbG5ra3RCMUVXc016Y09DRWxLWlQ3X3ZfODNWYVNFbDZzOW5MSm01a2lwc0VZRkFiTU9N?oc=5",
-   "published": "2026-12-30T18:47+07:00",
-   "feed": "gn_fed",
-   "tags": [
-    "Fed/ดอกเบี้ย"
-   ],
-   "lean": "NASบวก"
-  },
-  {
-   "title": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide By Investing.com",
-   "source": "Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
-   "published": "2026-12-30T18:46+07:00",
-   "feed": "gn_nas",
-   "tags": [
-    "Fed/ดอกเบี้ย"
-   ],
-   "lean": "NASบวก"
-  },
-  {
-   "title": "Wall Street looks for clues on next rate hike",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDRVTlNhNHBoS190X0M2cGVKa3hkZWNQUks0anVmeERubG5Ca1VqdEtlTm1FTEdRUnl2RlhFR01sZzRfMWcycC1wVXJBSzB6TFJhbGxuUVdxN2otYjJBbG1IZEplRE55Y3RMRDdhMEdVRXFRQ09IVGUyM3g0VndZT3pR0gGHAUFVX3lxTE9DNTZJTHZtUHczcXB4NnN1VWRoTUtWSEtSQng0aEZxVkRZX252eE9xX3Rnd1V5OWFUQmRjVGcwRUdlZFFCWGhkSC1aNFpOMkU5alF0RmVrckZybnBjT29CdTlncmVyS0xrVXJqSEpJSXBkbFR0dmIybzFNUW40MmZVbFdQcGZzRQ?oc=5",
-   "published": "2026-12-30T18:43+07:00",
-   "feed": "gn_cnbc",
-   "tags": [
-    "Fed/ดอกเบี้ย"
-   ],
-   "lean": "NASลบ"
-  },
-  {
-   "title": "If You Have $100 a Month to Invest, Here's the No. 1 ETF I'd Start With",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzFlakRiSkoxQkRGWTdVQmF3UklMSFphUG1aNzlENU5xUmNhSWxxZEg3Wng5SEZjdGd1WkNZN0Ntd29oRi1EMHFBU1JjOFgxLWFYQ0dTSzBRSGszWHk3a0s1ZEJWdkJLYVYwMV93cUxmaW0yYmZ1bEp2UXBuWHlTTFl5S2RkSVltU21jaQ?oc=5",
-   "published": "2026-12-30T18:24+07:00",
-   "feed": "gn_nas",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Prediction: Sandisk Stock Has Bottomed Out, and Now Is the Time to Buy",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWdzQzhrNjhGRHhsUU56Yk45RWZTU1BxWDd1RUw0djBndGtzR0lqQmFjeHhqMENlYmVLQmN4ckZ0QS15UDZEeDZLWUJJUUdsbjc1MnpPYnBkZ0MzWndwdERWWjQwTThLOXpvRkVKbjQ5MFh4bS1xN0dtMXFHOG5RWUZGZURKUlN4QjdwWnRheG80TTNI?oc=5",
-   "published": "2026-12-30T18:24+07:00",
-   "feed": "gn_nas",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Should iShares Nasdaq 100 ETF (IQQ) Be on Your Investing Radar?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVnlVaFZHM0VBX0tELUFDVnpKQXdhdjRBRWtOSU5CYW1KeHB3RHROckJ6VG5HQktIalJLMWlNNmktNmVYX3dCNVZSalpRMnlkSE9DWlpMd2tqQUlZMlhDZlZwRnpOSzQyZi1sSDluSWpFa0ttdXVyV0VzbHdTdloxQXpaWnJKTy1SbDJYZXRKWERfd0hfaEE?oc=5",
-   "published": "2026-12-30T17:20+07:00",
-   "feed": "gn_nas",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "AI in 2027: Where forward-looking investors are searching for the next big opportunity",
-   "source": "investingLive (ForexLive) RSS",
-   "link": "https://investinglive.com/stocks/ai-in-2027-where-forward-looking-investors-are-searching-for-the-next-big-opportunity/",
-   "published": "2026-12-30T15:46+07:00",
-   "feed": "investinglive",
-   "tags": [
-    "หุ้นเทค/AI"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "European stock market open: A quiet start as year-end trading winds down",
-   "source": "investingLive (ForexLive) RSS",
-   "link": "https://investinglive.com/stocks/european-stock-market-open-a-quiet-start-as-year-end-trading-winds-down/",
-   "published": "2026-12-30T15:31+07:00",
-   "feed": "investinglive",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "ดัชนี Nasdaq 100 อาจเผชิญแรงกดดันขาลง หลัง US ITC เปิดการไต่สวนเซมิคอนดักเตอร์ตามมาตรา 337",
-   "source": "TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObXVCelZpVnJ1WUVXM0Z0RmlrSm4yMzhVZ3FSQmozOGZrRXJZQkV0NnhCb1NXVVFWWGNfYzhicGtDQXllYWswZVF2QVJVcXM2OHhMRWFKWDhEWjEwZUdBdmdiQU8tV3dwME9vZVVJSkRGQjZLeVlyZjVuUzVTeXNORkxkaDhCMG5Nck04VlhpWnZBWUhKZVFISThYckRBUnZCQ1psaExGSTktMWhjQWhlNy1FTi1WclFDUlRLMG5RMW1PS0ZxUVJvN2xqMA?oc=5",
-   "published": "2026-12-30T13:52+07:00",
-   "feed": "gn_th",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Gold Falls As Investors Await Fed Minutes For Interest Rate Path Clues Ahead By Kedia Advisory",
-   "source": "Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQTlERGk5cUVfSjI5ODF4MEJFQURYZGtIc3ZvM2tOcUxtZnZNMU5lcnc1QlpPd2hrLTNrU0hkWTMtU1dJMlZIUmt2bFpMaFU2ZUtHaUpFTU9lUmhQcGFrQTN3ZEhlbGxiLUpFTGtMd21uZDEzdi1vZXcwcHRWcmtVTDBqOUV4YnVwQndEQXRsb3F1SDFMbDc5WUxjUUhicXZ3ZjlnR3NyWVRHeHU1TTRDajN3c0tEeU1YMnZ3b0V2c1g5ekVfZUtvTDNrQQ?oc=5",
-   "published": "2026-12-30T12:10+07:00",
-   "feed": "gn_fed",
-   "tags": [
-    "Fed/ดอกเบี้ย"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Revisiting our estimates for the Fed’s neutral rate",
-   "source": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TelR4eTExMjZaRE5QejlLUlRxRzFpcVpTLTBpY2UwcjV5ckJHLWZYVG5fdXJFT0pTay1rSVo4anBEaFczdW44cFlTYnRZZWc0V2dxa3JUcTl1Z3hFWWF5TXhVVVROdlNyT01WRFNrQm4?oc=5",
-   "published": "2026-12-30T11:33+07:00",
-   "feed": "gn_fed",
-   "tags": [
-    "Fed/ดอกเบี้ย"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "GBP/USD Price Forecast: Bears eye trading range break below 1.2700 as FOMC Minutes loom",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTDVsNkt4T2dXdlYtMUNKdFkwMW96QkVTajFObVpjaTFtaW9CTXNxVG5BZHo2N1VaU0xGaERBM2d3U0RUR3RzRkNpTDVHVlFRd3AyR2o4TF9aVzJWeE5GRjdCdUE4SEdLS1lNVE9GR0tQRFZ2amU5aW9rdFF2NnNlTUNxMzROZWphRGJxdGNYS3lzeHFTS3BGcUpZOE9KNnhfVzh2N3ltdnY5dThsaVJwZzJ1NjQ2VEFxVnotWlM5REZoOVBwaHNz?oc=5",
-   "published": "2026-12-30T11:22+07:00",
-   "feed": "gn_fed",
-   "tags": [
-    "Fed/ดอกเบี้ย"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Cathie Wood’s ARK Invest Sells Tesla Shares as Cybercab Delivery Puts MKBHD’s Head-Shaving Bet Back in Spotlight",
-   "source": "Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNeWkzbEVfVW82ZFBjeFJQbGtKWlpvVWc4Unl5NS03bjJ2aEFDbFZTV2VVbVl4a2dMNzkzMW5xSjlEVHFXSDZxSlJsSTNTc3BxWDdxTjlrRjZQdUpydVh3cjU2bkRWNFFWZXd6cVF3LWlxeC1VekRDTDR4ZzBCS094c3pCSzI1bUdFZGxKdnUzSEdhUFhyVmZXaFNqU1E5STJvNkw4dEtESW1uVFk1bnpacDdSQ1R3N2NUaVN3b2lSbndRMXVsblB3RDNVTlA4bE1Qb0lPNmZTR2JPbWlJUXZuUjFjenM4cDV3dS0zSGc3ZnNpaGd2SmFaNDAtZw?oc=5",
-   "published": "2026-12-30T11:16+07:00",
    "feed": "gn_tech",
    "tags": [
     "หุ้นเทค/AI"

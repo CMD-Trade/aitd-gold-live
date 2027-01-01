@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:37:38+07:00",
+ "generated_at": "2027-01-02T04:36:13+07:00",
  "note": "หัวข้อข่าวและลิงก์จาก RSS สาธารณะเท่านั้น · หมวดและ ทองบวก/ทองลบ/กลาง ติดอัตโนมัติจากคำในหัวข้อ (keyword) ไม่ใช่บทวิเคราะห์",
  "sources": [
   {
@@ -7,7 +7,7 @@
    "name": "Google News (gold)",
    "ok": true,
    "parsed": 100,
-   "fresh": 51,
+   "fresh": 48,
    "used": 10
   },
   {
@@ -15,7 +15,7 @@
    "name": "Google News ไทย (ราคาทอง)",
    "ok": true,
    "parsed": 100,
-   "fresh": 90,
+   "fresh": 88,
    "used": 8
   },
   {
@@ -23,7 +23,7 @@
    "name": "Google News (Fed)",
    "ok": true,
    "parsed": 100,
-   "fresh": 44,
+   "fresh": 32,
    "used": 5
   },
   {
@@ -31,23 +31,23 @@
    "name": "Reuters (via Google News)",
    "ok": true,
    "parsed": 100,
-   "fresh": 28,
+   "fresh": 32,
    "used": 5
   },
   {
    "id": "gn_kitco",
    "name": "Kitco (via Google News)",
    "ok": true,
-   "parsed": 77,
-   "fresh": 11,
+   "parsed": 62,
+   "fresh": 8,
    "used": 4
   },
   {
    "id": "gn_fxstreet",
    "name": "FXStreet (via Google News)",
    "ok": true,
-   "parsed": 97,
-   "fresh": 43,
+   "parsed": 81,
+   "fresh": 32,
    "used": 4
   },
   {
@@ -85,8 +85,8 @@
    "name": "Federal Reserve press",
    "ok": true,
    "parsed": 15,
-   "fresh": 1,
-   "used": 1
+   "fresh": 0,
+   "used": 0
   }
  ],
  "items": [
@@ -101,6 +101,40 @@
     "ดอลลาร์/บอนด์"
    ],
    "lean": "กลาง"
+  },
+  {
+   "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWktDZktvUHozWTY5S1VFeXFjZmZNRWdLT0paMnRCNjdubkdoUEdCS2pielp5dm9GZGd4M2I2ZHE1eFlDRGM5NVpSNkZlczFpTVY1RFo1dVBOSGVlVGM3eDhvU29WZjhvbEhDODN5UVZUVkJKRElqRENwZ3J6am9OcTItSUJJdmRCazRTSTRJWDhtV05nNnFadU0xcUhTOGRUWFdn?oc=5",
+   "published": "2027-01-01T21:12+07:00",
+   "feed": "gn_gold",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "The US dollar was the runaway winner in the FX market in 2026",
+   "source": "investingLive (ForexLive) RSS",
+   "link": "https://investinglive.com/forex/the-us-dollar-was-the-runaway-winner-in-the-fx-market-in-2026/",
+   "published": "2027-01-01T21:10+07:00",
+   "feed": "investinglive",
+   "tags": [
+    "ดอลลาร์/บอนด์"
+   ],
+   "lean": "กลาง"
+  },
+  {
+   "title": "‘ราคาทองโลก’ ร่วงต่อเนื่อง ต่ำสุดรอบกว่า 1 เดือน ดอลลาร์แข็ง-จับตารายงานประชุมเฟด | The Bangkok Insight",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02OHFBNEF0MXEyQkhBRjV5NFNUQ0ZXMTJWa3lhS2xsMnZrTDRpTDVzRE01N2NrdWQ0N1B4X2hEaVZJbjhCNy1HMjhCMlowVEhXa3BLN0F3?oc=5",
+   "published": "2027-01-01T20:54+07:00",
+   "feed": "gn_th",
+   "tags": [
+    "Fed/ดอกเบี้ย",
+    "ดอลลาร์/บอนด์"
+   ],
+   "lean": "ทองลบ"
   },
   {
    "title": "Silver is gaining ground on gold. Is it time to consider a pair trade?",
@@ -180,6 +214,17 @@
    "lean": "กลาง"
   },
   {
+   "title": "Affinity Gold Corp (AFYG.PK) | Stock Price & Latest News",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMVVlwbUlXdTljQ2Qxd0lsVV9OSDRaeGpFMXNFXzhsR2lod2tvYkxHZzQ5ZVNnZWMwcUxJdW9TRWFzUUhVTFVSbHN1Uk4zZ1ZPRTl0WDE0ZlFvYWoxMEYxREZsQVQtVTdtQWNraQ?oc=5",
+   "published": "2027-01-01T16:48+07:00",
+   "feed": "gn_reuters",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "กลาง"
+  },
+  {
    "title": "Is Franco Nevada (TSX:FNV) Undervalued After Gold Volatility And Project Risk Concerns?",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZExhdVItZW9YalNLX3daUGl3UWIzVEFkZnU2SkhtUHppWGF0Vl9Cd0NaRHRFS1E4bWxRU0hlUHMwd1pVT1dQSUhEa29PV3hLTHN3Y3dpUnhXUVp3QkVPakY2LWNqVThtdkZTVk55eVFkSUx1WUJYUjFBOXE0SkN5ZGtPQzFDeEstMURFVjFZMHNHbDFhS2xreGNDT3BXeW8?oc=5",
@@ -224,6 +269,17 @@
    "lean": "กลาง"
   },
   {
+   "title": "Alma Gold Inc (ALGLF.PK) | Stock Price & Latest News",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fNWVRbVZ3TmRWQkZCTFlmeE9tQ2tjMU9UWFI3U1BrZlRNUC02VjZQQ1BWWGZpSTRFNG85M0pCNlBaTW9ocUJfcktIYWQtNGppZm9BdWk2VDRaSURYdzRrRg?oc=5",
+   "published": "2027-01-01T14:19+07:00",
+   "feed": "gn_reuters",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "กลาง"
+  },
+  {
    "title": "Gold rate today Tanishq vs Malabar vs Kalyan vs Joyalukkas 1 January 2027; check 24k, 18k gold prices on New Year's Day",
    "source": "Livemint",
    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPeWdpVTEtN19qLW1yc1JCVVNiV1JwZHFhY3gycTJmME5PZlk3aVpDTkw3SWJYdjlsWUhaWklYaHdGUXBtSXFvZUVjcU1hTndjY2VYcEdyNXdWUWo1dVFnTlZ3bUt3ZE9NRmVaSFFwMHUySHNsV2RTbzBSVEc3TUFSVG9oa1l3VlRyRlJpSTdzY3dScDMzaUVqdklyMGVmNEs3UFZoVmsyY0NIYzBjQ3pCeWlHWGQtbFpEUFJ6VTVXdlY4VndoTU9xendnT2R1VEluR2s2WlJWY20tVDZZT3ZwTzloY0p3SzAyaTR2NzAxMlhEbUhDUXRDTnBJZnlESEdHcV9uS05tbVhtRFc1YVo1bVZ30gGXAkFVX3lxTE1yZTFQR1RTWUhzbHVlOWZ0czByeGxhb3d0Mzg0UDdBSGkyWkpPWWtmS2xBbmJuaGdDdUF2SGRLdm02VEpjWDVFc095Q3ZFNEV4cDNhRjBzdUhwS2YzMjFhcnB5T2tkNW1qOUNWdy1CeTA3U2xpZFRNQ2k3OXdQN1BVMVdLNDJfdE5FaWJjTFpkSVdNYTduTW9uQ3EzWS1ZVjBKZTIwQlQwZ0ZZS21hNXVTS2tTdmlra1FnVXR6d3ZnSHNFXzVJZS1Hb1gzdnc3ZFB3M0V0NXVJcGtmQVBmclF3Nlp6Uk1jSDFjdW95YnU2TVVLX3hwT21vQ01lQW9WNXBvZmV2TWpiT2FlYXFYRTRmTDlraTJMcw?oc=5",
@@ -248,7 +304,7 @@
   {
    "title": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns",
    "source": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cno?oc=5",
    "published": "2027-01-01T13:05+07:00",
    "feed": "gn_fed",
    "tags": [
@@ -267,6 +323,17 @@
     "ทั่วไป"
    ],
    "lean": "ทองบวก"
+  },
+  {
+   "title": "“ทองคำ” เช้านี้ร่วง 950 บ. “รูปพรรณ” ขายออก 57,900 บาท | ข่าวหุ้นธุรกิจ",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95NmtjQVlEWVRyQjgtb185NFZlcHBFajhaYWRiUkItNFg3MHBKakJYVmVnbEZvWkRQZkl6eS1lc2RNRlpIcVlZbDNicXk1bUNZWnQ2SktB?oc=5",
+   "published": "2027-01-01T12:08+07:00",
+   "feed": "gn_th",
+   "tags": [
+    "ทั่วไป"
+   ],
+   "lean": "ทองลบ"
   },
   {
    "title": "ราคาทองคำนิวยอร์กดีดบวกครั้งแรกรอบ 4 วัน ผวา'ทรัมป์' จ่อโจมตีอิหร่านรอบใหม่",
@@ -347,79 +414,13 @@
    "lean": "กลาง"
   },
   {
-   "title": "ทองปีใหม่พุ่ง! เปิดราคาทองวันนี้ 1 มกราคม 2570 | มุมข่าว",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjM2Q5NjRkdzh5WTV4UGJjeUkweXRlcWFteEREUDMyVVhudlQtOWJuS1FHQzdHUHZ2M0pGM19BZEFVdHVVdjRIbU5MZ0VkVEwxbUV0YXRvbXZ5dU9lUDBfbWlucFZnc3Q3UmIyQmczVGU1UkVtc2MzZ0tIQmR0dGc?oc=5",
-   "published": "2027-01-01T10:11+07:00",
-   "feed": "gn_th",
-   "tags": [
-    "ราคาทองไทย"
-   ],
-   "lean": "ทองบวก"
-  },
-  {
-   "title": "ราคาทองคำเปิดตลาดรับปีใหม่วันนี้ 1ม.ค. ขยับขึ้น 300 บาท | The Better",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95VjFJaUZfNG1OUzBqZFhVRExnNFR1T25DYmxfMzVvbnlkRnRBYXpmMXozMVEtVlh2S053cUlySk5pendQeWhCQkhuNEF5Qno1UC0wQzNR?oc=5",
-   "published": "2027-01-01T10:10+07:00",
-   "feed": "gn_th",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "ทองบวก"
-  },
-  {
-   "title": "ราคาทองวันนี้ 1 ม.ค. เปิดตลาดทะยาน 300 บาท ทองแท่งขายออก 57,800 บาท",
-   "source": "The Bangkok Insight",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxV09WWWctZnlCYzBSUGpUWU1tamVDYVA4c3ZVX1Z4dzdzQ2Z6N25vVWJKOEU4MjA3TnhfVWFEdk83dW51RTYwcnc5RWFBcjRCaUJIUFFRNjJlOWpHczlxQUEwdklBekg3R3BxbG1HYnlaZEZwVzVFUQ?oc=5",
-   "published": "2027-01-01T10:06+07:00",
-   "feed": "gn_th",
-   "tags": [
-    "ราคาทองไทย"
-   ],
-   "lean": "ทองบวก"
-  },
-  {
-   "title": "ราคาทองคำเพิ่มขึ้น 300 บาท รับปีใหม่ 1 ม.ค. 70",
-   "source": "เดลินิวส์",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4OTc0UWE5clpaS1ZPZXdUQjBfSENSOGlUcURVeGcyOWtyQjR2M2wtWjVweVdUQkZ2WVJTZ1U3TGs0MVNHXzlVMUIzdDkxeXBDcDhV?oc=5",
-   "published": "2027-01-01T09:58+07:00",
-   "feed": "gn_th",
-   "tags": [
-    "ทั่วไป"
-   ],
-   "lean": "ทองบวก"
-  },
-  {
-   "title": "Central banks sensitive to gold prices, but 2027 buying may beat 10-year average: WGC’s Kavita Chacko",
-   "source": "Livemint",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYXlSQ3FSbmNiVHRqZjR4VW9NV1hHS3ZYLVFmMllYVDJIOWpkekUtdHp3UDU1MF9OOXZNUTdRX1psbjhweVZaVEJ4Z2RWQU9XdDZsdnJ0QjlxYThHSEhoeVFqSVRLYmFsMGNla1F0VWN5WU43S0VYTkVNNFFuSEZFOFlUTmdPME1TaWo2QWpjdUpXbU9rX2dMaTMxSWlNeVFxVWJrSXg1RDRjWENJckVFNVBubWI4ajVXcUhTMmZ4ZXU4STBBS2wyT292VUxSSjTSAdQBQVVfeXFMTlJJbS1TMXhBdWFhaTlpTU9Yb3MxbFd2MDFBNW9YVG9tSUNGa01uSzRvZk16Qm83b3h0VVRwamRneWxzTDNFenoyTklMeGNDUmdHVmdRLUpKUGVaZm03Rzgyc2hOdXdzSUNoU0x2LVh6TlZrRWpnUjNkVkI1UnpkQnNBM09SVUR2THlMVUlaMHNIZzUyM0RJQXg2M1RoTGlNSXdnT1kyNmRGY0NpZmRkcGh1SFQ4Q21LS3h4SFZtWmhRZldueGZWR3ZVNXdsMXVKeVQyWDk?oc=5",
-   "published": "2027-01-01T09:30+07:00",
-   "feed": "gn_gold",
-   "tags": [
-    "ธนาคารกลาง"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Lingbao Gold Group Co Ltd (LGBOF.PK) | Stock Price & Latest News",
+   "title": "B2Gold Corp. (BTOC.F) | Stock Price & Latest News",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zd3hHZlpsMk9CYVNiRWhMS1p2QjBYQ3o2MGxfSU5mQnZlcmFHVEQyc0pSOHZOQjJKWUdibUZwTHluSmNDUXVUREJvSG5pNUxlYnJvaVBDUm5GUG1vbjdXMjNhOXMtakhhNjNOM3hR?oc=5",
-   "published": "2027-01-01T08:20+07:00",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xT2s3SXdJSWRpRGdRMXFIenJ6c21DNTJmN0hONmlBR3pJZU94OUVrWDFPVTYwZEdLR25UTllPM0lnYjhDTUxlaElPWEtnX2ZSamtiQ2lQTUE1blRYdTZFRlQtZnNwM0RkaHVOZUtn?oc=5",
+   "published": "2027-01-01T10:40+07:00",
    "feed": "gn_reuters",
    "tags": [
     "ทั่วไป"
-   ],
-   "lean": "กลาง"
-  },
-  {
-   "title": "Copper price soars in New York as Trump imposes tariff on refined metal",
-   "source": "Mining.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
-   "published": "2027-01-01T07:52+07:00",
-   "feed": "gn_gold",
-   "tags": [
-    "ภูมิรัฐศาสตร์"
    ],
    "lean": "กลาง"
   }
